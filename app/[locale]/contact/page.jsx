@@ -160,7 +160,10 @@ export default async function Contact({ params: { locale } }) {
         <div className="h-16 md:h-20 bg-black">
 
         </div>
-        <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 text-TextBlack desktop:px-0">
+        <section className="w-full flex flex-col items-center">
+          <BookConsult translations={BookConsultTranslations} locale={locale}></BookConsult>
+        </section>
+        <section className="mx-auto w-full max-w-[1200px] px-5 pt-4 pb-16 text-TextBlack desktop:px-0">
           <h1 className="text-3xl font-bold md:text-4xl">{info.title}</h1>
           <p className="mt-3 max-w-3xl text-lg">{info.intro}</p>
           <dl className="mt-6 grid gap-5 sm:grid-cols-2">
@@ -178,9 +181,6 @@ export default async function Contact({ params: { locale } }) {
               </li>
             ))}
           </ul>
-        </section>
-        <section className="w-full flex flex-col items-center">
-          <BookConsult translations={BookConsultTranslations} locale={locale}></BookConsult>
         </section>
       </TranslationsProvider>
     </div>
