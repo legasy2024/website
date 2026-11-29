@@ -47,7 +47,7 @@ function BookConsult({ translations, locale = "es" }) {
   const cityText = translations?.city_value || "Cali, Colombia";
   const hoursText = translations?.hours_value || "Lunes a sábados de 8am a 5pm";
   const phoneText = translations?.phone_value || "+57 (310) 311 0611";
-  const emailText = translations?.email_value || "hola@legassystudio.com";
+  const emailText = translations?.email_value || "contacto@legassystudio.com";
 
   const mapEmbedLang = locale === "en" ? "en" : "es";
   const mapEmbedSrc = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3979.946111!2d-76.5473362!3d3.4076593!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e30a1e8dcdea0b1%3A0xd2a4746403b31719!2sLegassy%20Tattoo%20Studio!5e0!3m2!1s${mapEmbedLang}!2sco!4v1725960000000!5m2!1s${mapEmbedLang}!2sco`;
