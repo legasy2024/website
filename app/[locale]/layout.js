@@ -92,12 +92,13 @@ export default async function Layout({ children, params: { locale } }) {
           id="ahrefs-analytics"
           src="https://analytics.ahrefs.com/analytics.js"
           data-key="eKnA0CCNRBrH8RuXrQ94Ug"
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
         {/* Microsoft Clarity (mapas de calor y grabaciones de sesión).
-            Solo en producción, igual que GA4, para no grabar localhost ni previews. */}
+            Solo en producción, igual que GA4, para no grabar localhost ni previews.
+            lazyOnload: se carga cuando la página ya terminó, para no frenar el LCP en celular. */}
         {process.env.VERCEL_ENV === "production" && (
-          <Script id="microsoft-clarity" strategy="afterInteractive">
+          <Script id="microsoft-clarity" strategy="lazyOnload">
             {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zi96j6puor");`}
           </Script>
         )}

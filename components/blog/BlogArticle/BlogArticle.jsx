@@ -176,6 +176,34 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
                 />
               </>
             )}
+            {/* Enlaces internos a las páginas del estudio: ayudan a que Google
+                rastree e indexe portafolio, piercing y contacto desde el blog. */}
+            <nav
+              aria-label={locale === "es" ? "Conoce el estudio" : "About the studio"}
+              className="mt-8 border-t border-[#e5e5e5] pt-5 text-sm text-[#2a2a2a]"
+            >
+              <p className="font-bold mb-2">
+                {locale === "es" ? "Conoce Legassy Studio en Cali" : "Visit Legassy Studio in Cali"}
+              </p>
+              <ul className="flex flex-wrap gap-x-5 gap-y-2">
+                {[
+                  { path: "", es: "Estudio de tatuajes en Cali", en: "Tattoo studio in Cali" },
+                  { path: "portfolio", es: "Ver portafolio de tatuajes", en: "See our tattoo portfolio" },
+                  { path: "piercing", es: "Piercing en Cali", en: "Piercing in Cali" },
+                  { path: "contact", es: "Contacto y ubicación", en: "Contact and location" },
+                ].map((l) => (
+                  <li key={l.path || "home"}>
+                    <Link
+                      href={l.path ? `/${locale}/${l.path}` : `/${locale}`}
+                      data-cta={`blog_studio_link_${l.path || "home"}`}
+                      className="underline underline-offset-2 text-[#A14E05] hover:text-[#8a3f04]"
+                    >
+                      {locale === "es" ? l.es : l.en}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
         </div>
 

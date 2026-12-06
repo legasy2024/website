@@ -323,7 +323,7 @@ function buildCourseSchema(locale, content) {
         description: content.videosDescription,
         thumbnailUrl: `${SITE}${video.poster}`,
         contentUrl: `${SITE}${video.src}`,
-        uploadDate: "2026-11-02",
+        uploadDate: "2026-11-02T00:00:00-05:00",
         inLanguage: "es",
       })),
       {

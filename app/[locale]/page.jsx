@@ -20,7 +20,7 @@ const i18nNameSpaces = ["home", "navbar", "experience", "help", "projects"];
 
 
 const metadata = {
-  title: "Legassy Studio - Estudio Premium de Tatuajes en Cali, Colombia",
+  title: "Estudio de Tatuajes en Cali, Colombia | Legassy Studio",
   description: "Estudio privado de tatuajes en el sur de Cali, cerca de Mall Plaza. Realismo, línea fina, microrealismo y más. Asesoría y cotización gratis por WhatsApp.",
   keywords: "tatuajes cali, estudio de tatuajes cali, tatuadores en cali, tatuaje realista, línea fina, microrealismo, tatuajes personalizados, sur de cali",
   language: "es",

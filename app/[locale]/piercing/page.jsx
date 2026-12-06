@@ -12,7 +12,7 @@ const copy = {
     },
     h1: "Piercing en Cali",
     intro:
-      "En Legassy Studio, en el sur de Cali, hacemos todo tipo de perforaciones. Te asesoramos en la zona y la joya antes de empezar, y la asesoría es gratis por WhatsApp.",
+      "En Legassy Studio, estudio de tatuajes y piercing en el sur de Cali, hacemos todo tipo de perforaciones: oreja, nariz, rostro, boca y cuerpo. Te asesoramos en la zona y la joya antes de empezar, y la asesoría es gratis por WhatsApp.",
     cta: "Pedir asesoría de piercing",
     waText: "Hola! Vengo de la página de piercing y quisiera una asesoría.",
     typesTitle: "Perforaciones que hacemos",
@@ -60,9 +60,11 @@ const copy = {
     ],
     linksTitle: "También te puede interesar",
     links: [
+      { href: "/es", label: "Estudio de tatuajes en Cali" },
       { href: "/es/portfolio", label: "Portafolio de tatuajes" },
       { href: "/es/contact", label: "Cómo llegar al estudio" },
       { href: "/es/blog/tu-primer-tatuaje-en-cali-paso-a-paso", label: "Tu primer tatuaje en Cali" },
+      { href: "/es/valle-del-cauca", label: "Tatuajes y piercing en el Valle del Cauca" },
     ],
   },
   en: {
@@ -122,6 +124,7 @@ const copy = {
     linksTitle: "You may also like",
     links: [
       { href: "/en/tattoo-trip", label: "Plan a tattoo trip to Cali" },
+      { href: "/en", label: "Tattoo studio in Cali" },
       { href: "/en/portfolio", label: "Tattoo portfolio" },
       { href: "/en/contact", label: "How to get to the studio" },
     ],

@@ -39,7 +39,7 @@ const copy = {
     meta: {
       title: "Tatuajes y piercing en el Valle del Cauca | Legassy Studio",
       description:
-        "Estudio de tatuajes y piercing en el sur de Cali para todo el Valle del Cauca: Jamundí, Palmira, Yumbo, Candelaria y más. Asesoría y cotización gratis por WhatsApp.",
+        "Estudio de tatuajes y piercing en el sur de Cali para todo el Valle del Cauca: Jamundí, Palmira, Yumbo y más. Asesoría gratis por WhatsApp.",
     },
     h1: "Tatuajes y piercing para todo el Valle del Cauca",
     intro:
@@ -127,9 +127,9 @@ const copy = {
   },
   en: {
     meta: {
-      title: "Tattoos and Piercing in Valle del Cauca, Colombia | Legassy Studio",
+      title: "Tattoos and Piercing in Valle del Cauca | Legassy Studio",
       description:
-        "Tattoo and piercing studio in south Cali serving all of Valle del Cauca: Jamundí, Palmira, Yumbo, Candelaria and more. English spoken. Free consultation on WhatsApp.",
+        "Tattoo and piercing studio in south Cali for all of Valle del Cauca: Jamundí, Palmira, Yumbo and more. English spoken. Free consultation on WhatsApp.",
     },
     h1: "Tattoos and piercing for all of Valle del Cauca",
     intro:

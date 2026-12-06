@@ -8,7 +8,7 @@ const copy = {
     meta: {
       title: "Get Tattooed in Cali, Colombia: Plan Your Tattoo Trip",
       description:
-        "Planning a tattoo trip to Colombia? Legassy Studio is a private studio in south Cali. English spoken, free consultation on WhatsApp, real reviews from travelers.",
+        "Planning a tattoo trip to Colombia? Legassy Studio is a private studio in south Cali. English spoken, free WhatsApp consultation, reviews from travelers.",
     },
     h1: "Get tattooed in Cali, Colombia",
     intro:
