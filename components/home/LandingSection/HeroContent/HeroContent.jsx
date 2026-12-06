@@ -104,33 +104,35 @@ function HeroContent( { translations } ) {
       </motion.div>
       
       <div className="flex flex-col items-center justify-center p-5 text-center">
-        <motion.h1 
+        {/* El lema es visual; el H1 es la frase con "estudio de tatuajes en Cali"
+            para que Google entienda de qué trata la página (antes el H1 era el lema). */}
+        <motion.p 
           className="bg-gradient-to-b from-white to-[#989898] text-transparent bg-clip-text text-2xl   md:text-5xl p-1"
           initial={false}
           animate="visible"
           variants={titleVariants}
         >
           {translations.hero_title}
-        </motion.h1>
+        </motion.p>
         
 
-        <motion.h2 
+        <motion.p 
           className={`text-[#D8CDBC]  text-[40px]  md:text-8xl mb-4 ${eagleFont.className}`}
           initial="hidden"
           animate="visible"
           variants={subtitleVariants}
         >
           {translations.hero_subtitle}
-        </motion.h2>
+        </motion.p>
         
-        <motion.p 
+        <motion.h1 
           className="text-TextSecondary-100 max-w-96 mt-5 text-center text-lg"
           initial="hidden"
           animate="visible"
           variants={descriptionVariants}
         >
-          {translations.hero_text}{" "}
-        </motion.p>
+          {translations.hero_text}
+        </motion.h1>
         
         <motion.a
           initial="hidden"

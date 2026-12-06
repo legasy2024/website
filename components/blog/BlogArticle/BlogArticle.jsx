@@ -187,14 +187,15 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
               </p>
               <ul className="flex flex-wrap gap-x-5 gap-y-2">
                 {[
+                  { path: "", es: "Estudio de tatuajes en Cali", en: "Tattoo studio in Cali" },
                   { path: "portfolio", es: "Ver portafolio de tatuajes", en: "See our tattoo portfolio" },
                   { path: "piercing", es: "Piercing en Cali", en: "Piercing in Cali" },
                   { path: "contact", es: "Contacto y ubicación", en: "Contact and location" },
                 ].map((l) => (
-                  <li key={l.path}>
+                  <li key={l.path || "home"}>
                     <Link
-                      href={`/${locale}/${l.path}`}
-                      data-cta={`blog_studio_link_${l.path}`}
+                      href={l.path ? `/${locale}/${l.path}` : `/${locale}`}
+                      data-cta={`blog_studio_link_${l.path || "home"}`}
                       className="underline underline-offset-2 text-[#A14E05] hover:text-[#8a3f04]"
                     >
                       {locale === "es" ? l.es : l.en}
