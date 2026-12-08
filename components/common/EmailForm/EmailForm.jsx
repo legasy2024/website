@@ -28,6 +28,7 @@ function EmailForm({ onSubmit, className, confirm_email_form, error_email_form }
         method: "POST",
         headers: {
           "Content-Type": "application/json",
+          Accept: "application/json",
         },
         body: JSON.stringify({ email }),
       });

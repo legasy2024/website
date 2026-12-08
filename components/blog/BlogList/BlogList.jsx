@@ -40,11 +40,12 @@ const BlogList = ({ posts, locale }) => {
             key={post.slug || post.title}
             variants={item}
             custom={index}
-            initial="hidden"
+            // La primera tanda se pinta visible desde el HTML (no espera al JS: mejora el LCP en celular)
+            initial={index < POSTS_PER_PAGE ? false : "hidden"}
             animate="visible"
             className="w-full py-2 first:pt-0 last:pb-0"
           >
-            <BlogCard post={post} locale={locale} />
+            <BlogCard post={post} locale={locale} priority={index === 0} />
           </motion.div>
         ))}
       </div>

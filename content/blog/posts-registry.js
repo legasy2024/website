@@ -941,7 +941,8 @@ const blogPostsRegistry = [
       "es": "Cuidado",
       "en": "Aftercare"
     },
-    "published": true,
+    // Unido a tattoo-exercise-guide (301 en next.config.mjs, dic 2026)
+    "published": false,
     "order": 49
   },
   {
