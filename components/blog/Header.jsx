@@ -38,7 +38,8 @@ translations}) => {
       <motion.div 
         className="relative z-10 px-4 md:px-12 pt-28 md:pt-36 pb-10 md:pb-12"
         variants={headerVariants}
-        initial="initial"
+        // Visible desde el HTML: el título es el LCP en celular y no debe esperar al JS
+        initial={false}
         animate="animate"
       >
         <div className="max-w-[1200px] flex flex-col md:flex-row md:items-end md:justify-between mx-auto gap-4 md:gap-8">

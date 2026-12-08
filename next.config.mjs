@@ -94,6 +94,17 @@ const nextConfig = {
                 permanent: true,
             },
             {
+                // Artículo de gimnasio unido a la guía de ejercicio (competían por la misma búsqueda)
+                source: '/es/blog/como-entrenar-en-el-gimnasio-sin-estirar-la-piel-de-un-tatuaje-nuevo',
+                destination: '/es/blog/se-puede-hacer-ejercicio-despues-de-tatuarse',
+                permanent: true,
+            },
+            {
+                source: '/en/blog/how-to-train-at-the-gym-without-stretching-a-new-tattoo',
+                destination: '/en/blog/can-you-exercise-after-getting-tattoo',
+                permanent: true,
+            },
+            {
                 source: '/:path*',
                 has: [{ type: 'host', value: 'website-omega-silk-59.vercel.app' }],
                 destination: 'https://www.legassystudio.com/:path*',

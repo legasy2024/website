@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 
-const BlogCard = ({ post, locale }) => {
+const BlogCard = ({ post, locale, priority = false }) => {
   return (
     <Link
       href={`/${locale}/blog/${post.slug}`}
@@ -14,6 +14,7 @@ const BlogCard = ({ post, locale }) => {
             alt={post.title}
             fill
             unoptimized
+            priority={priority}
             className="object-cover transition-transform duration-300 group-hover:scale-105"
             sizes="(max-width: 640px) 96px, 176px"
           />

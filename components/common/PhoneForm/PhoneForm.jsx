@@ -63,6 +63,7 @@ function PhoneForm({ onSubmit, className, confirm_phone_form, error_phone_form }
         method: "POST",
         headers: {
           "Content-Type": "application/json",
+          Accept: "application/json",
         },
         body: JSON.stringify({ phone: fullPhoneNumber }),
       });
