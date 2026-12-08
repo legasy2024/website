@@ -88,6 +88,13 @@ const nextConfig = {
         // El alias *.vercel.app de producción servía el sitio completo (contenido duplicado para Google)
         return [
             {
+                // Enlace corto para la bio de Instagram: mide en GA4 las visitas que llegan desde ahí.
+                // Temporal (307) para poder cambiar el destino; luego / elige /es o /en según el idioma del celular.
+                source: '/ig',
+                destination: '/?utm_source=instagram&utm_medium=social&utm_campaign=bio',
+                permanent: false,
+            },
+            {
                 // /curses era una página de 25 palabras que competía con /academy
                 source: '/:locale(en|es)/curses',
                 destination: '/:locale/academy',
