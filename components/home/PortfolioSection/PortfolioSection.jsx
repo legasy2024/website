@@ -1,5 +1,6 @@
 import PortfolioGallery from "./PortfolioGallery/PortfolioGallery";
 import CtaButton from "@/components/common/CtaButton/CtaButton";
+import Link from "next/link";
 import localFont from "next/font/local";
 
 const eagleFont = localFont({
@@ -61,6 +62,18 @@ function PortfolioSection({ translations, locale }) {
           {/* Pass the locale prop to PortfolioGallery */}
           <PortfolioGallery locale={locale} />
         </div>
+
+        {/* Enlace a la galería del blog que posiciona "tatuajes pequeños para mujer" */}
+        <p className="-mt-4 mb-10 text-center text-TextBlack">
+          {locale === "en" ? "Looking for something delicate? " : "¿Buscas algo delicado? "}
+          <Link
+            href={locale === "en" ? "/en/blog/small-tattoos-for-women-gallery" : "/es/blog/tatuajes-pequenos-para-mujer-galeria"}
+            data-cta="home_portfolio_small_tattoos_women"
+            className="font-semibold text-BgOrange underline underline-offset-4 hover:opacity-80"
+          >
+            {locale === "en" ? "See small tattoo ideas for women →" : "Mira ideas de tatuajes pequeños para mujer →"}
+          </Link>
+        </p>
 
         <a
           className="mt-20"

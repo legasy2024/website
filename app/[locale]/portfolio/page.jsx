@@ -80,6 +80,7 @@ const localContent = {
     guides: [
       { href: "/es/blog/tatuajes-de-realismo-en-cali", label: "Tatuajes de realismo en Cali" },
       { href: "/es/blog/tatuajes-de-linea-fina-en-cali-durabilidad-del-trazo", label: "Línea fina: cómo hacer que dure" },
+      { href: "/es/blog/tatuajes-pequenos-para-mujer-galeria", label: "Tatuajes pequeños para mujer: ideas con fotos" },
       { href: "/es/blog/tatuajes-pequenos-y-minimalistas-en-cali", label: "Tatuajes pequeños y minimalistas" },
       { href: "/es/blog/mangas-y-tatuajes-grandes-en-cali", label: "Mangas y tatuajes grandes" },
       { href: "/es/blog/cuanto-cuesta-un-tatuaje-en-cali", label: "Qué define el precio" },
@@ -96,6 +97,7 @@ const localContent = {
     guides: [
       { href: "/en/blog/realism-tattoos-in-cali-colombia", label: "Realism tattoos in Cali" },
       { href: "/en/blog/fine-line-tattoos-in-cali-durability", label: "Fine line: how to make it last" },
+      { href: "/en/blog/small-tattoos-for-women-gallery", label: "Small tattoos for women: ideas with photos" },
       { href: "/en/blog/small-and-minimalist-tattoos-in-cali-colombia", label: "Small and minimalist tattoos" },
       { href: "/en/blog/sleeves-and-large-tattoos-in-cali-colombia", label: "Sleeves and large tattoos" },
       { href: "/en/blog/how-much-does-a-tattoo-cost-in-cali-colombia", label: "What sets the price" },
