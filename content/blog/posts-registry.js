@@ -1237,7 +1237,7 @@ const blogPostsRegistry = [
       "es": "tatuajes-pequenos-para-mujer-galeria",
       "en": "small-tattoos-for-women-gallery"
     },
-    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/07.jpg",
+    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/01.jpg",
     "date": {
       "es": "15 de abril de 2026",
       "en": "April 15, 2026"
