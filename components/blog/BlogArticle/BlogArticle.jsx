@@ -42,6 +42,7 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
     id,
     title,
     date,
+    dateModified,
     contentHtml,
     gallery,
     faq,
@@ -51,6 +52,11 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
   } = content;
 
   const { html, toc } = buildToc(contentHtml);
+  const updatedLabel = /^\d{4}-\d{2}-\d{2}$/.test(dateModified || "")
+    ? new Intl.DateTimeFormat(locale === "es" ? "es-CO" : "en-US", {
+        day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+      }).format(new Date(`${dateModified}T12:00:00Z`))
+    : null;
   // El último H2 "Sigue leyendo / Keep reading" es el bloque de interlinking, no va en el índice
   const tocItems = html.includes("<!-- related:start -->")
     ? toc.slice(0, -1)
@@ -83,7 +89,9 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
 
         {/* Fecha y autor */}
         <p className="text-sm text-center text-[#888] mb-10">
-          {date}
+          {updatedLabel
+            ? `${locale === "es" ? "Actualizado el" : "Updated"} ${updatedLabel}`
+            : date}
           {author?.name && (
             <>
               {" · "}
@@ -95,6 +103,48 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
 
         {/* Tarjeta blanca de lectura */}
         <div className="bg-white text-[#1a1a1a] rounded-xl p-5 md:p-10">
+        {/* Galería: va primero para que se vean los tatuajes antes del texto */}
+        {gallery?.items?.length > 0 && (
+          <section className="mb-12">
+            {gallery.title && (
+              <h2 className="text-2xl md:text-3xl font-bold mb-3 text-[#111]">
+                {gallery.title}
+              </h2>
+            )}
+            {gallery.description && (
+              <p className="text-[#444] mb-8">{gallery.description}</p>
+            )}
+
+            <div className={styles.galleryGrid}>
+              {gallery.items.map((item, index) => (
+                <article key={`${item.image}-${index}`} className={styles.galleryCard}>
+                  <div className={styles.galleryImageWrap}>
+                    <Image
+                      src={item.image}
+                      alt={item.alt || item.title || `Referencia de tatuaje ${index + 1}`}
+                      loading={index < 3 ? "eager" : "lazy"}
+                      fill
+                      unoptimized
+                      className="object-cover"
+                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
+                    />
+                  </div>
+                  <div className={styles.galleryBody}>
+                    {item.title && (
+                      <h3 className="text-lg font-semibold text-[#111] mb-2">
+                        {item.title}
+                      </h3>
+                    )}
+                    {item.description && (
+                      <p className="text-sm leading-6 text-[#333]">{item.description}</p>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* Índice + contenido HTML */}
         <div className="flex flex-col lg:flex-row lg:gap-12 lg:items-start">
           {tocItems.length > 1 && (
@@ -217,48 +267,6 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
                   <summary className="font-semibold cursor-pointer text-[#111]">{q}</summary>
                   <p className="mt-3 text-[#333] leading-relaxed">{a}</p>
                 </details>
-              ))}
-            </div>
-          </section>
-        )}
-
-        {/* Galería */}
-        {gallery?.items?.length > 0 && (
-          <section className="mt-12">
-            {gallery.title && (
-              <h2 className="text-2xl md:text-3xl font-bold mb-3 text-[#111]">
-                {gallery.title}
-              </h2>
-            )}
-            {gallery.description && (
-              <p className="text-[#444] mb-8">{gallery.description}</p>
-            )}
-
-            <div className={styles.galleryGrid}>
-              {gallery.items.map((item, index) => (
-                <article key={`${item.image}-${index}`} className={styles.galleryCard}>
-                  <div className={styles.galleryImageWrap}>
-                    <Image
-                      src={item.image}
-                      alt={item.alt || item.title || `Referencia de tatuaje ${index + 1}`}
-                      loading="lazy"
-                      fill
-                      unoptimized
-                      className="object-cover"
-                      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    />
-                  </div>
-                  <div className={styles.galleryBody}>
-                    {item.title && (
-                      <h3 className="text-lg font-semibold text-[#111] mb-2">
-                        {item.title}
-                      </h3>
-                    )}
-                    {item.description && (
-                      <p className="text-sm leading-6 text-[#333]">{item.description}</p>
-                    )}
-                  </div>
-                </article>
               ))}
             </div>
           </section>
