@@ -42,6 +42,7 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
     id,
     title,
     date,
+    dateModified,
     contentHtml,
     gallery,
     faq,
@@ -51,6 +52,11 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
   } = content;
 
   const { html, toc } = buildToc(contentHtml);
+  const updatedLabel = /^\d{4}-\d{2}-\d{2}$/.test(dateModified || "")
+    ? new Intl.DateTimeFormat(locale === "es" ? "es-CO" : "en-US", {
+        day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+      }).format(new Date(`${dateModified}T12:00:00Z`))
+    : null;
   // El último H2 "Sigue leyendo / Keep reading" es el bloque de interlinking, no va en el índice
   const tocItems = html.includes("<!-- related:start -->")
     ? toc.slice(0, -1)
@@ -83,7 +89,9 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
 
         {/* Fecha y autor */}
         <p className="text-sm text-center text-[#888] mb-10">
-          {date}
+          {updatedLabel
+            ? `${locale === "es" ? "Actualizado el" : "Updated"} ${updatedLabel}`
+            : date}
           {author?.name && (
             <>
               {" · "}
