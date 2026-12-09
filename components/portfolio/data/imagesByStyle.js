@@ -94,6 +94,22 @@ import lineaFina20 from "../assets/linea-fina/lineaFina20.jpg"
 import lineaFina21 from "../assets/linea-fina/lineaFina21.jpg"
 import lineaFina22 from "../assets/linea-fina/lineaFina22.jpg"
 import lineaFina23 from "../assets/linea-fina/lineaFina23.jpg"
+/* Fotos con fondo neutro (dic 2026) */
+import lineaFina24 from "../assets/linea-fina/lineaFina24.jpg"
+import lineaFina25 from "../assets/linea-fina/lineaFina25.jpg"
+import lineaFina26 from "../assets/linea-fina/lineaFina26.jpg"
+import lineaFina27 from "../assets/linea-fina/lineaFina27.jpg"
+import lineaFina28 from "../assets/linea-fina/lineaFina28.jpg"
+import lineaFina29 from "../assets/linea-fina/lineaFina29.jpg"
+import lineaFina30 from "../assets/linea-fina/lineaFina30.jpg"
+import lineaFina31 from "../assets/linea-fina/lineaFina31.jpg"
+import lineaFina32 from "../assets/linea-fina/lineaFina32.jpg"
+import lineaFina33 from "../assets/linea-fina/lineaFina33.jpg"
+import lineaFina34 from "../assets/linea-fina/lineaFina34.jpg"
+import lineaFina35 from "../assets/linea-fina/lineaFina35.jpg"
+import lineaFina36 from "../assets/linea-fina/lineaFina36.jpg"
+import lineaFina37 from "../assets/linea-fina/lineaFina37.jpg"
+import lineaFina38 from "../assets/linea-fina/lineaFina38.jpg"
 
 
 /* Microrealismo */
@@ -227,6 +243,21 @@ import lineaFina20Thumb from "../thumbs/linea-fina/lineaFina20.jpg"
 import lineaFina21Thumb from "../thumbs/linea-fina/lineaFina21.jpg"
 import lineaFina22Thumb from "../thumbs/linea-fina/lineaFina22.jpg"
 import lineaFina23Thumb from "../thumbs/linea-fina/lineaFina23.jpg"
+import lineaFina24Thumb from "../thumbs/linea-fina/lineaFina24.jpg"
+import lineaFina25Thumb from "../thumbs/linea-fina/lineaFina25.jpg"
+import lineaFina26Thumb from "../thumbs/linea-fina/lineaFina26.jpg"
+import lineaFina27Thumb from "../thumbs/linea-fina/lineaFina27.jpg"
+import lineaFina28Thumb from "../thumbs/linea-fina/lineaFina28.jpg"
+import lineaFina29Thumb from "../thumbs/linea-fina/lineaFina29.jpg"
+import lineaFina30Thumb from "../thumbs/linea-fina/lineaFina30.jpg"
+import lineaFina31Thumb from "../thumbs/linea-fina/lineaFina31.jpg"
+import lineaFina32Thumb from "../thumbs/linea-fina/lineaFina32.jpg"
+import lineaFina33Thumb from "../thumbs/linea-fina/lineaFina33.jpg"
+import lineaFina34Thumb from "../thumbs/linea-fina/lineaFina34.jpg"
+import lineaFina35Thumb from "../thumbs/linea-fina/lineaFina35.jpg"
+import lineaFina36Thumb from "../thumbs/linea-fina/lineaFina36.jpg"
+import lineaFina37Thumb from "../thumbs/linea-fina/lineaFina37.jpg"
+import lineaFina38Thumb from "../thumbs/linea-fina/lineaFina38.jpg"
 import microrealismo1Thumb from "../thumbs/microrealismo/micro1.JPG"
 import microrealismo2Thumb from "../thumbs/microrealismo/micro2.jpg"
 import microrealismo3Thumb from "../thumbs/microrealismo/micro3.jpg"
@@ -262,7 +293,7 @@ import libre3Thumb from "../thumbs/libre/libre3.JPEG"
 export const imageByStyles = {
     'realismo': [realismo53, realismo51, realismo54, realismo56, realismo48, realismo49, realismo57, realismo50, realismo52, realismo58, realismo55, realismo1, realismo59, realismo2, realismo4, realismo3, realismo6, realismo7, realismo5, realismo8, realismo9, realismo10, realismo11, realismo12, realismo13, realismo14, realismo15, realismo16, realismo17, realismo18, realismo19, realismo20, realismo21, realismo22, realismo23, realismo24, realismo25, realismo26, realismo27, realismo28, realismo29, realismo30, realismo31, realismo32, realismo33, realismo34, realismo35, realismo36, realismo37, realismo38, realismo39, realismo40, realismo41, realismo42, realismo43, realismo44, realismo45, realismo46, realismo47],
     'surrealismo': [surrealismo12, surrealismo11, surrealismo10, surrealismo9, surrealismo8, surrealismo7, surrealismo6, surrealismo5, surrealismo4, surrealismo3, surrealismo2, surrealismo1],
-    "linea_fina": [lineaFina23, lineaFina22, lineaFina21, lineaFina20, lineaFina19, lineaFina18, lineaFina17, lineaFina16, lineaFina15, lineaFina14, lineaFina13, lineaFina12, lineaFina11, lineaFina10, lineaFina9, lineaFina8, lineaFina1, lineaFina4, lineaFina3, lineaFina5, lineaFina7],
+    "linea_fina": [lineaFina24, lineaFina25, lineaFina26, lineaFina27, lineaFina28, lineaFina29, lineaFina30, lineaFina31, lineaFina32, lineaFina33, lineaFina34, lineaFina35, lineaFina36, lineaFina37, lineaFina38, lineaFina23, lineaFina22, lineaFina21, lineaFina20, lineaFina19, lineaFina18, lineaFina17, lineaFina16, lineaFina15, lineaFina14, lineaFina13, lineaFina12, lineaFina11, lineaFina10, lineaFina9, lineaFina8, lineaFina1, lineaFina4, lineaFina3, lineaFina5, lineaFina7],
     "microrealismo": [microrealismo10, microrealismo9, microrealismo8, microrealismo7, microrealismo6, microrealismo5, microrealismo4, microrealismo3, microrealismo2, microrealismo1],
 /*     PUNTILLISMO: ["/images/puntillismo1.jpg", "/images/puntillismo2.jpg"], */
     "anime": [anime8, anime7, anime6, anime5, anime4, anime3, anime2, anime1],
@@ -273,7 +304,7 @@ export const imageByStyles = {
 export const thumbByStyles = {
     'realismo': [realismo53Thumb, realismo51Thumb, realismo54Thumb, realismo56Thumb, realismo48Thumb, realismo49Thumb, realismo57Thumb, realismo50Thumb, realismo52Thumb, realismo58Thumb, realismo55Thumb, realismo1Thumb, realismo59Thumb, realismo2Thumb, realismo4Thumb, realismo3Thumb, realismo6Thumb, realismo7Thumb, realismo5Thumb, realismo8Thumb, realismo9Thumb, realismo10Thumb, realismo11Thumb, realismo12Thumb, realismo13Thumb, realismo14Thumb, realismo15Thumb, realismo16Thumb, realismo17Thumb, realismo18Thumb, realismo19Thumb, realismo20Thumb, realismo21Thumb, realismo22Thumb, realismo23Thumb, realismo24Thumb, realismo25Thumb, realismo26Thumb, realismo27Thumb, realismo28Thumb, realismo29Thumb, realismo30Thumb, realismo31Thumb, realismo32Thumb, realismo33Thumb, realismo34Thumb, realismo35Thumb, realismo36Thumb, realismo37Thumb, realismo38Thumb, realismo39Thumb, realismo40Thumb, realismo41Thumb, realismo42Thumb, realismo43Thumb, realismo44Thumb, realismo45Thumb, realismo46Thumb, realismo47Thumb],
     'surrealismo': [surrealismo12Thumb, surrealismo11Thumb, surrealismo10Thumb, surrealismo9Thumb, surrealismo8Thumb, surrealismo7Thumb, surrealismo6Thumb, surrealismo5Thumb, surrealismo4Thumb, surrealismo3Thumb, surrealismo2Thumb, surrealismo1Thumb],
-    "linea_fina": [lineaFina23Thumb, lineaFina22Thumb, lineaFina21Thumb, lineaFina20Thumb, lineaFina19Thumb, lineaFina18Thumb, lineaFina17Thumb, lineaFina16Thumb, lineaFina15Thumb, lineaFina14Thumb, lineaFina13Thumb, lineaFina12Thumb, lineaFina11Thumb, lineaFina10Thumb, lineaFina9Thumb, lineaFina8Thumb, lineaFina1Thumb, lineaFina4Thumb, lineaFina3Thumb, lineaFina5Thumb, lineaFina7Thumb],
+    "linea_fina": [lineaFina24Thumb, lineaFina25Thumb, lineaFina26Thumb, lineaFina27Thumb, lineaFina28Thumb, lineaFina29Thumb, lineaFina30Thumb, lineaFina31Thumb, lineaFina32Thumb, lineaFina33Thumb, lineaFina34Thumb, lineaFina35Thumb, lineaFina36Thumb, lineaFina37Thumb, lineaFina38Thumb, lineaFina23Thumb, lineaFina22Thumb, lineaFina21Thumb, lineaFina20Thumb, lineaFina19Thumb, lineaFina18Thumb, lineaFina17Thumb, lineaFina16Thumb, lineaFina15Thumb, lineaFina14Thumb, lineaFina13Thumb, lineaFina12Thumb, lineaFina11Thumb, lineaFina10Thumb, lineaFina9Thumb, lineaFina8Thumb, lineaFina1Thumb, lineaFina4Thumb, lineaFina3Thumb, lineaFina5Thumb, lineaFina7Thumb],
     "microrealismo": [microrealismo10Thumb, microrealismo9Thumb, microrealismo8Thumb, microrealismo7Thumb, microrealismo6Thumb, microrealismo5Thumb, microrealismo4Thumb, microrealismo3Thumb, microrealismo2Thumb, microrealismo1Thumb],
 /*     PUNTILLISMO: ["/images/puntillismo1.jpg", "/images/puntillismo2.jpg"], */
     "anime": [anime8Thumb, anime7Thumb, anime6Thumb, anime5Thumb, anime4Thumb, anime3Thumb, anime2Thumb, anime1Thumb],
