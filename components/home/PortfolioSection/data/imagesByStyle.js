@@ -94,6 +94,22 @@ import lineaFina20 from "../../../portfolio/thumbs/linea-fina/lineaFina20.jpg"
 import lineaFina21 from "../../../portfolio/thumbs/linea-fina/lineaFina21.jpg"
 import lineaFina22 from "../../../portfolio/thumbs/linea-fina/lineaFina22.jpg"
 import lineaFina23 from "../../../portfolio/thumbs/linea-fina/lineaFina23.jpg"
+/* Fotos con fondo neutro (dic 2026) */
+import lineaFina24 from "../../../portfolio/thumbs/linea-fina/lineaFina24.jpg"
+import lineaFina25 from "../../../portfolio/thumbs/linea-fina/lineaFina25.jpg"
+import lineaFina26 from "../../../portfolio/thumbs/linea-fina/lineaFina26.jpg"
+import lineaFina27 from "../../../portfolio/thumbs/linea-fina/lineaFina27.jpg"
+import lineaFina28 from "../../../portfolio/thumbs/linea-fina/lineaFina28.jpg"
+import lineaFina29 from "../../../portfolio/thumbs/linea-fina/lineaFina29.jpg"
+import lineaFina30 from "../../../portfolio/thumbs/linea-fina/lineaFina30.jpg"
+import lineaFina31 from "../../../portfolio/thumbs/linea-fina/lineaFina31.jpg"
+import lineaFina32 from "../../../portfolio/thumbs/linea-fina/lineaFina32.jpg"
+import lineaFina33 from "../../../portfolio/thumbs/linea-fina/lineaFina33.jpg"
+import lineaFina34 from "../../../portfolio/thumbs/linea-fina/lineaFina34.jpg"
+import lineaFina35 from "../../../portfolio/thumbs/linea-fina/lineaFina35.jpg"
+import lineaFina36 from "../../../portfolio/thumbs/linea-fina/lineaFina36.jpg"
+import lineaFina37 from "../../../portfolio/thumbs/linea-fina/lineaFina37.jpg"
+import lineaFina38 from "../../../portfolio/thumbs/linea-fina/lineaFina38.jpg"
 
 
 /* Microrealismo */
@@ -136,7 +152,7 @@ import libre3 from "../../../portfolio/thumbs/libre/libre3.JPEG"
 export const imageByStyles = {
     'realismo': [realismo53, realismo51, realismo54, realismo56, realismo48, realismo49, realismo57, realismo50, realismo52, realismo58, realismo55, realismo1, realismo59, realismo2, realismo4, realismo3, realismo6, realismo7, realismo5, realismo8, realismo9, realismo10, realismo11, realismo12, realismo13, realismo14, realismo15, realismo16, realismo17, realismo18, realismo19, realismo20, realismo21, realismo22, realismo23, realismo24, realismo25, realismo26, realismo27, realismo28, realismo29, realismo30, realismo31, realismo32, realismo33, realismo34, realismo35, realismo36, realismo37, realismo38, realismo39, realismo40, realismo41, realismo42, realismo43, realismo44, realismo45, realismo46, realismo47],
     'surrealismo': [surrealismo12, surrealismo11, surrealismo10, surrealismo9, surrealismo8, surrealismo7, surrealismo6, surrealismo5, surrealismo4, surrealismo3, surrealismo2, surrealismo1],
-    "linea_fina": [lineaFina23, lineaFina22, lineaFina21, lineaFina20, lineaFina19, lineaFina18, lineaFina17, lineaFina16, lineaFina15, lineaFina14, lineaFina13, lineaFina12, lineaFina11, lineaFina10, lineaFina9, lineaFina8, lineaFina1, lineaFina4, lineaFina3, lineaFina5, lineaFina7],
+    "linea_fina": [lineaFina24, lineaFina25, lineaFina26, lineaFina27, lineaFina28, lineaFina29, lineaFina30, lineaFina31, lineaFina32, lineaFina33, lineaFina34, lineaFina35, lineaFina36, lineaFina37, lineaFina38, lineaFina23, lineaFina22, lineaFina21, lineaFina20, lineaFina19, lineaFina18, lineaFina17, lineaFina16, lineaFina15, lineaFina14, lineaFina13, lineaFina12, lineaFina11, lineaFina10, lineaFina9, lineaFina8, lineaFina1, lineaFina4, lineaFina3, lineaFina5, lineaFina7],
     "microrealismo": [microrealismo10, microrealismo9, microrealismo8, microrealismo7, microrealismo6, microrealismo5, microrealismo4, microrealismo3, microrealismo2, microrealismo1],
 /*     PUNTILLISMO: ["/images/puntillismo1.jpg", "/images/puntillismo2.jpg"], */
     "anime": [anime8, anime7, anime6, anime5, anime4, anime3, anime2, anime1],
