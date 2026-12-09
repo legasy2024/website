@@ -87,6 +87,18 @@ const nextConfig = {
     async redirects() {
         // El alias *.vercel.app de producción servía el sitio completo (contenido duplicado para Google)
         return [
+            // Fotos de la galería de tatuajes pequeños para mujer renombradas para Google Imágenes (2026-12-09)
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/01.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-escorpion-cadera.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/02.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-tortuga-brazo.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/03.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-colibri-brazo.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/04.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-retrato-perro-toby.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/05.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-palabra-now-muneca.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/06.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-frase-costilla.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/07.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-palabra-indeleble-hombro.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/08.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-frase-aqui-y-ahora-brazo.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/10.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-palabra-divine-costilla.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/15.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-nombre-luciana-muneca.jpg', permanent: true },
+            { source: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/18.jpg', destination: '/img/portfolio-blog/galleries/gallery-tatuajes-pequenos-mujer/tatuaje-pequeno-mujer-margarita-antebrazo.jpg', permanent: true },
             {
                 // Enlace corto para la bio de Instagram: mide en GA4 las visitas que llegan desde ahí.
                 // Temporal (307) para poder cambiar el destino; luego / elige /es o /en según el idioma del celular.
