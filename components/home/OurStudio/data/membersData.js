@@ -49,7 +49,7 @@ export const membersDataEs = [
     {
         id: crypto.randomUUID(),
         name: "Badson",
-        art: "",
+        art: "Black and Gray",
         position: "Tatuador",
         img: badsonImg,
         alt: "Badson",
@@ -115,7 +115,7 @@ export const membersDataEn = [
     {
         id: crypto.randomUUID(),
         name: "Badson",
-        art: "",
+        art: "Black and Gray",
         position: "Tattoo Artist",
         img: badsonImg,
         alt: "Badson",
