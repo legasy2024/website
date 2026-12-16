@@ -4,3 +4,27 @@
     background-size: cover;
     background-repeat: no-repeat;
 }
+
+/* Carrusel lateral de reseñas: sin barra nativa (la reemplazan contador, flechas y barra de progreso) */
+.reviews-track {
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.reviews-track::-webkit-scrollbar {
+    display: none;
+}
+
+.reviews-hint-arrow {
+    display: inline-block;
+    animation: reviews-hint 1.4s ease-in-out infinite;
+}
+
+@keyframes reviews-hint {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(6px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reviews-hint-arrow { animation: none; }
+}
