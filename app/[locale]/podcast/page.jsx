@@ -1,4 +1,3 @@
-import Link from "next/link";
 //Functions
 import TranslationsProvider from "@/TranslationsProvider";
 import initTranslations from "@/i18n";
@@ -7,7 +6,8 @@ import podcastEn from "@/locales/en/podcast.json";
 
 //Components
 import PodcastComponent from "@/components/podcast/Header";
-import FirestoreEpisodes from "@/components/podcast/FirestoreEpisodes";
+import PodcastShowcase from "@/components/podcast/PodcastShowcase";
+import { getPodcastEpisodes } from "@/lib/podcastEpisodes";
 
 //Diferent namespaces
 const i18nNameSpaces = [
@@ -122,33 +122,17 @@ export default async function Podcast({ params: { locale } }) {
   const { t, resources } = await initTranslations(locale, i18nNameSpaces);
   const content = locale === "en" ? podcastEn.content : podcastEs.content;
   const intro = locale === "en" ? podcastIntro.en : podcastIntro.es;
+  const episodes = await getPodcastEpisodes(locale);
 
   return (
-    <div className="bg-white">
+    <div className="bg-[#0B0B0B]">
       <TranslationsProvider
         resources={resources}
         locale={locale}
         namespaces={i18nNameSpaces}
       >
         <PodcastComponent content={content} />
-        <section className="mx-auto w-full max-w-[1200px] px-5 py-10 text-TextBlack desktop:px-0">
-          <h2 className="text-2xl font-bold md:text-3xl">{intro.title}</h2>
-          {intro.paragraphs.map((text) => (
-            <p key={text} className="mt-3 max-w-3xl text-lg">{text}</p>
-          ))}
-          <ul className="mt-5 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-x-6">
-            {intro.links.map((link) => (
-              <li key={link.href}>
-                {link.external ? (
-                  <a href={link.href} target="_blank" rel="noopener noreferrer" className="font-semibold underline underline-offset-4">{link.label}</a>
-                ) : (
-                  <Link href={link.href} className="font-semibold underline underline-offset-4">{link.label}</Link>
-                )}
-              </li>
-            ))}
-          </ul>
-        </section>
-        <FirestoreEpisodes />
+        <PodcastShowcase episodes={episodes} locale={locale} intro={intro} />
       </TranslationsProvider>
     </div>
   );
