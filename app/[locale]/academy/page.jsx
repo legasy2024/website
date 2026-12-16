@@ -342,7 +342,10 @@ const sectionTagClass = "text-xs tracking-[0.3em] text-[#D8CDBC] md:text-sm";
 
 export default function AcademyPage({ params: { locale } }) {
   const content = locale === "en" ? pageContent.en : pageContent.es;
-  const teachers = locale === "en" ? membersDataEn : membersDataEs;
+  // Docentes: solo los tatuadores del equipo (no recepción ni dirección).
+  const teachers = (locale === "en" ? membersDataEn : membersDataEs).filter(
+    (member) => member.position === "Tatuador" || member.position === "Tattoo Artist"
+  );
   const ctaUrl = whatsappUrl(content.whatsappText);
 
   return (
