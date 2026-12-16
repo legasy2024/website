@@ -11,8 +11,6 @@ function PortfolioGallery({ locale }) {
 
   const [selectedStyle, setSelectedStyle] = useState(tattooStyles[0]);
 
-  console.log(selectedStyle)
-
   return (
     <>
       <div className="w-full h-full flex flex-col justify-center items-center md:items-start">
@@ -22,7 +20,7 @@ function PortfolioGallery({ locale }) {
           locale={locale}
         />
       </div>
-      <TattooCarrousel selectedStyle={selectedStyle} />
+      <TattooCarrousel selectedStyle={selectedStyle} locale={locale} />
     </>
   );
 }

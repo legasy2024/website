@@ -1,21 +1,31 @@
-.custom-scrollbar::-webkit-scrollbar {
-  height: 6px;
+/* La barra de desplazamiento nativa se oculta: la reemplazan el contador, las flechas y la barra de progreso */
+.carousel-track {
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
 }
 
-.custom-scrollbar::-webkit-scrollbar-track {
-  background: transparent;
+.carousel-track::-webkit-scrollbar {
+  display: none;
 }
 
-.custom-scrollbar::-webkit-scrollbar-thumb {
-  background: rgba(0, 0, 0, 0.3);
-  border-radius: 10px;
+/* Flecha del texto guía: se mueve hacia la derecha para invitar a deslizar */
+.swipe-hint-arrow {
+  display: inline-block;
+  animation: swipe-hint 1.4s ease-in-out infinite;
 }
 
-.custom-scrollbar::-webkit-scrollbar-thumb:hover {
-  background: rgba(0, 0, 0, 0.5);
+@keyframes swipe-hint {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(6px);
+  }
 }
 
-.custom-scrollbar {
-  scrollbar-width: thin;
-  scrollbar-color: rgba(0, 0, 0, 0.3) transparent;
+@media (prefers-reduced-motion: reduce) {
+  .swipe-hint-arrow {
+    animation: none;
+  }
 }
