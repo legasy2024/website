@@ -75,6 +75,10 @@ function Footer({ translations, locale = "es", navLinks = {} }) {
             <FaClock className="w-3.5 h-3.5 text-BgOrange shrink-0" />
             <span>{hours}</span>
           </div>
+
+          <Link href={`/${locale}/privacy`} className="text-gray-400 underline underline-offset-2 hover:text-white transition-colors">
+            {locale === "en" ? "Privacy policy" : "Política de privacidad"}
+          </Link>
         </div>
 
         {/* Redes Sociales */}
