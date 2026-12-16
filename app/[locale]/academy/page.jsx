@@ -1,11 +1,13 @@
 import localFont from "next/font/local";
 import Image from "next/image";
 import heroImg from "../../../public/img/academy/artista-tatuando-estudio-legassy.jpg";
-import mentorshipImg from "../../../public/img/academy/mentoria-1-a-1-academia-tatuaje-cali.jpg";
-import designClassImg from "../../../public/img/academy/clase-diseno-procreate-academia.jpg";
-import drawingImg from "../../../public/img/academy/alumno-dibujando-academia.jpg";
-import syntheticImg from "../../../public/img/academy/estudiante-practica-piel-sintetica.jpg";
 import studentFinalImg from "../../../public/img/academy/estudiante-luisa-proyecto-final.jpg";
+import correctingImg from "../../../public/img/academy/experiencias/docente-corrigiendo-diseno-academia.jpg";
+import kitPracticeImg from "../../../public/img/academy/experiencias/estudiante-tatuando-piel-sintetica.jpg";
+import sketchingImg from "../../../public/img/academy/experiencias/alumno-dibujando-boceto-academia.jpg";
+import academyHeroImg from "../../../public/img/academy/experiencias/clase-ilustracion-tablero-academia.jpg";
+import machinePracticeImg from "../../../public/img/academy/experiencias/estudiante-practica-maquina-academia.jpg";
+import liningImg from "../../../public/img/academy/experiencias/estudiante-delineando-piel-sintetica.jpg";
 import workSleeveImg from "../../../public/img/academy/manga-cristo-realismo-legassy.jpg";
 import workPortraitImg from "../../../public/img/academy/retrato-ozzy-realismo-legassy.jpg";
 import workFineLineImg from "../../../public/img/academy/floral-linea-fina-mano-legassy.jpg";
@@ -80,11 +82,11 @@ const pageContent = {
     methodDescription:
       "A diferencia de las academias donde eres un alumno más en un salón de 30 personas, aquí la formación es 1 a 1. Condensamos más de 15 años de experiencia de nuestros artistas residentes en un modelo enfocado en técnica milimétrica y en cómo construir una carrera.",
     methodCards: [
-      { id: "01", title: "100% personalizado", text: "Formación 1 a 1: el artista te acompaña y te corrige trazo a trazo.", image: mentorshipImg },
+      { id: "01", title: "100% personalizado", text: "Formación 1 a 1: el artista te acompaña y te corrige trazo a trazo.", image: correctingImg },
       { id: "02", title: "Dentro de un estudio activo", text: "Te formas en las mismas estaciones donde nuestros artistas atienden a sus clientes.", image: heroImg },
-      { id: "03", title: "Kit Profesional Royal", text: "Máquina inalámbrica, cartuchos clínicos e insumos premium incluidos.", image: designClassImg },
-      { id: "04", title: "De piel sintética a piel real", text: "Practicas sobre piel sintética y terminas con un proyecto en piel real bajo supervisión.", image: syntheticImg },
-      { id: "05", title: "Marca y ventas", text: "Aprendes a posicionar tu marca, defender tus precios y registrar tu trabajo en foto y video.", image: drawingImg },
+      { id: "03", title: "Kit Profesional Royal", text: "Máquina inalámbrica, cartuchos clínicos e insumos premium incluidos.", image: kitPracticeImg },
+      { id: "04", title: "De piel sintética a piel real", text: "Practicas sobre piel sintética y terminas con un proyecto en piel real bajo supervisión.", image: liningImg },
+      { id: "05", title: "Marca y ventas", text: "Aprendes a posicionar tu marca, defender tus precios y registrar tu trabajo en foto y video.", image: sketchingImg },
     ],
     planTag: "PLAN DE ESTUDIOS",
     planTitle: "4 módulos, de la hoja en blanco a tu primer cliente",
@@ -188,11 +190,11 @@ const pageContent = {
     methodDescription:
       "Unlike academies where you are one of 30 students in a room, here training is one-on-one. We condense more than 15 years of our resident artists’ experience into a model focused on precise technique and on building a career.",
     methodCards: [
-      { id: "01", title: "100% personalized", text: "One-on-one training: the artist guides and corrects you line by line.", image: mentorshipImg },
+      { id: "01", title: "100% personalized", text: "One-on-one training: the artist guides and corrects you line by line.", image: correctingImg },
       { id: "02", title: "Inside a working studio", text: "You train at the same stations where our artists tattoo their clients.", image: heroImg },
-      { id: "03", title: "Royal Professional Kit", text: "Wireless machine, clinical cartridges and premium supplies included.", image: designClassImg },
-      { id: "04", title: "From synthetic to real skin", text: "You practice on synthetic skin and finish with a real-skin project under supervision.", image: syntheticImg },
-      { id: "05", title: "Brand and sales", text: "You learn to position your brand, defend your prices and document your work in photo and video.", image: drawingImg },
+      { id: "03", title: "Royal Professional Kit", text: "Wireless machine, clinical cartridges and premium supplies included.", image: kitPracticeImg },
+      { id: "04", title: "From synthetic to real skin", text: "You practice on synthetic skin and finish with a real-skin project under supervision.", image: liningImg },
+      { id: "05", title: "Brand and sales", text: "You learn to position your brand, defend your prices and document your work in photo and video.", image: sketchingImg },
     ],
     planTag: "CURRICULUM",
     planTitle: "4 modules, from a blank page to your first client",
@@ -357,7 +359,7 @@ export default function AcademyPage({ params: { locale } }) {
 
       {/* Hero */}
       <section className="relative overflow-hidden px-6 pb-16 pt-32 md:px-12 md:pb-24 md:pt-40">
-        <Image src={heroImg} alt="" fill priority className="object-cover object-center" sizes="100vw" />
+        <Image src={academyHeroImg} alt="" fill priority className="object-cover object-center" sizes="100vw" />
         <div className="absolute inset-0 bg-gradient-to-b from-black/80 via-black/70 to-[#0B0B0B]" />
         <div className="relative z-10 mx-auto max-w-6xl">
           <p className={sectionTagClass}>{content.sectionTag}</p>
@@ -506,11 +508,11 @@ export default function AcademyPage({ params: { locale } }) {
         <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-2">
           <div className="relative aspect-[16/10] overflow-hidden rounded-3xl">
             <Image
-              src={mentorshipImg}
-              alt={locale === "en" ? "One-on-one mentoring at the academy" : "Mentoría 1 a 1 en la academia"}
+              src={machinePracticeImg}
+              alt={locale === "en" ? "Student practicing with a tattoo machine on synthetic skin at the academy" : "Estudiante practicando con máquina sobre piel sintética en la academia"}
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
-              className="object-cover"
+              className="object-cover object-[50%_30%]"
             />
           </div>
           <div>
