@@ -1,8 +1,8 @@
 import alejandroImg from '../assets/alejandroNavia.png';
 import pabloImg from '../assets/pabloOrdonez.jpg';
 import miguelImg from '../assets/miguelRaigoza.png';
-import nathalia from '../assets/nathaliaPerez.png';
-import paolaImg from '../assets/paolaMarin.jpg'
+import badsonImg from '../assets/badson.jpg';
+import paolaImg from '../assets/paolaMarin.jpg';
 import angelImg from '../assets/angel.png';
 import mapacheImg from '../assets/mapache.png';
 import jeffImg from '../assets/jeff.png';
@@ -29,15 +29,6 @@ export const membersDataEs = [
     },
     {
         id: crypto.randomUUID(),
-        name: "Nathalia Perez",
-        art: "Puntillismo",
-        position: "Tatuadora",
-        img: nathalia,
-        alt: "Nathalia Perez",
-        lang: "es",
-    },
-    {
-        id: crypto.randomUUID(),
         name: "Ángel",
         art: "Realismo Sombra",
         position: "Tatuador",
@@ -57,9 +48,18 @@ export const membersDataEs = [
     },
     {
         id: crypto.randomUUID(),
+        name: "Badson",
+        art: "",
+        position: "Tatuador",
+        img: badsonImg,
+        alt: "Badson",
+        lang: "es",
+    },
+    {
+        id: crypto.randomUUID(),
         name: "Paola Marin",
         art: "",
-        position: "Recepcionista",
+        position: "Shop Manager",
         img: paolaImg,
         alt: "Paola Marin",
         lang: "es",
@@ -68,9 +68,9 @@ export const membersDataEs = [
         id: crypto.randomUUID(),
         name: "Pablo Ordoñez",
         art: "",
-        position: "Manager de Contenidos",
+        position: "Fundador",
         img: pabloImg,
-        alt: "Pablo Ornóñez",
+        alt: "Pablo Ordoñez",
         lang: "es",
     }
 ]
@@ -96,15 +96,6 @@ export const membersDataEn = [
     },
     {
         id: crypto.randomUUID(),
-        name: "Nathalia Perez",
-        art: "Pointillism",
-        position: "Tattoo Artist",
-        img: nathalia,
-        alt:"Nathalia Perez",
-        lang: "en",
-    },
-    {
-        id: crypto.randomUUID(),
         name: "Ángel",
         art: "Shadow Realism",
         position: "Tattoo Artist",
@@ -123,18 +114,27 @@ export const membersDataEn = [
     },
     {
         id: crypto.randomUUID(),
+        name: "Badson",
+        art: "",
+        position: "Tattoo Artist",
+        img: badsonImg,
+        alt: "Badson",
+        lang: "en",
+    },
+    {
+        id: crypto.randomUUID(),
         name: "Paola Marin",
         art: "",
-        position: "Receptionist",
+        position: "Shop Manager",
         img: paolaImg,
-        alt:"Paola Marin",
+        alt: "Paola Marin",
         lang: "en",
     },
     {
         id: crypto.randomUUID(),
         name: "Pablo Ordoñez",
         art: "",
-        position: "Content Manager",
+        position: "Founder",
         img: pabloImg,
         alt:"Pablo Ordoñez",
         lang: "en",

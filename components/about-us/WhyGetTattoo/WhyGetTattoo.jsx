@@ -9,13 +9,11 @@ import userCrown from "../assets/usercrown.svg";
 import diamond from "../assets/diamond.svg";
 import ValueCard from "./ValueCard/ValueCard";
 
-import carr1 from "../assets/carrousel1.png";
-import carr2 from "../assets/carrousel2.png";
-import carr3 from "../assets/carrousel3.png";
-import carr4 from "../assets/carrousel4.png";
-import carr5 from "../assets/carrousel5.png";
-import carr6 from "../assets/carrousel6.png";
-import carr7 from "../assets/carrousel8.png";
+import espacio1 from "../assets/espacio-1.jpg";
+import espacio2 from "../assets/espacio-2.jpg";
+import espacio3 from "../assets/espacio-3.jpg";
+import espacio4 from "../assets/espacio-4.jpg";
+import espacio5 from "../assets/espacio-5.jpg";
 
 import { motion, useAnimation } from "framer-motion";
 import { useEffect, useRef } from "react";
@@ -27,13 +25,11 @@ const eagleFont = localFont({
 });
 
 const carrouselImages = [
-  { id: crypto.randomUUID(), src: carr1, alt: "carrousel image 1" },
-  { id: crypto.randomUUID(), src: carr2, alt: "carrousel image 2" },
-  { id: crypto.randomUUID(), src: carr3, alt: "carrousel image 3" },
-  { id: crypto.randomUUID(), src: carr4, alt: "carrousel image 4" },
-  { id: crypto.randomUUID(), src: carr5, alt: "carrousel image 5" },
-  { id: crypto.randomUUID(), src: carr6, alt: "carrousel image 6" },
-  { id: crypto.randomUUID(), src: carr7, alt: "carrousel image 7" }
+  { id: "espacio-1", src: espacio1, alt: "Recepción de Legassy Studio en Cali" },
+  { id: "espacio-2", src: espacio2, alt: "Recepción y muro del equipo de Legassy Studio" },
+  { id: "espacio-3", src: espacio3, alt: "Zona de tatuaje de Legassy Studio" },
+  { id: "espacio-4", src: espacio4, alt: "Tatuadores trabajando en Legassy Studio" },
+  { id: "espacio-5", src: espacio5, alt: "Salón de la academia de tatuaje de Legassy Studio" },
 ];
 
 const Hey = ""
@@ -275,7 +271,7 @@ const WhyGetTattoo = ({ translations }) => {
             repeat: Infinity,
             repeatType: "loop",
             ease: "linear",
-            duration: 90, 
+            duration: 65,
           }}
         >
           {[...carrouselImages, ...carrouselImages].map(
