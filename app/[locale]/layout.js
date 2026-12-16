@@ -102,6 +102,14 @@ export default async function Layout({ children, params: { locale } }) {
             {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zi96j6puor");`}
           </Script>
         )}
+        {/* Píxel de Meta (dataset "Legassy Studio" del Business de Meta). Solo en producción.
+            PageView al cargar; el píxel registra solo los cambios de página del navegador.
+            Los clics a WhatsApp se envían como evento "Contact" desde lib/analytics.js. */}
+        {process.env.VERCEL_ENV === "production" && (
+          <Script id="meta-pixel" strategy="lazyOnload">
+            {`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','903349634421360');fbq('track','PageView');`}
+          </Script>
+        )}
       </head>
       <body className={dm_sans.className}>
         <TranslationsProvider
