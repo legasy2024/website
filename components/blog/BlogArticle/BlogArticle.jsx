@@ -224,6 +224,34 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
                 />
               </>
             )}
+            {/* Lectores en inglés (sobre todo EE. UU.): invitarlos a viajar a Cali a tatuarse. */}
+            {locale === "en" && (
+              <aside className="mt-8 rounded-lg border border-[#e5e5e5] bg-white p-5 md:p-6">
+                <p className="font-bold text-lg text-[#212121]">Get tattooed in Cali, Colombia</p>
+                <p className="mt-1 text-sm text-[#2a2a2a]">
+                  Planning a trip to Colombia? Legassy Studio is a private tattoo studio in south Cali. We speak English,
+                  plan your design with you on WhatsApp before you fly, and help you time the session around your trip.
+                </p>
+                <div className="mt-4 flex flex-col gap-3 sm:flex-row">
+                  <Link
+                    href="/en/tattoo-trip"
+                    data-cta="blog_tattoo_trip_link"
+                    className="text-center bg-[#212121] text-white font-medium py-2 px-6 rounded-lg transition-colors hover:bg-black"
+                  >
+                    Plan your tattoo trip
+                  </Link>
+                  <Link
+                    href={whatsappUrl}
+                    data-cta="blog_tattoo_trip_whatsapp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-center bg-[#A14E05] text-white font-medium py-2 px-6 rounded-lg transition-colors hover:bg-[#8a3f04]"
+                  >
+                    Message us on WhatsApp
+                  </Link>
+                </div>
+              </aside>
+            )}
             {/* Enlaces internos a las páginas del estudio: ayudan a que Google
                 rastree e indexe portafolio, piercing y contacto desde el blog. */}
             <nav

@@ -57,6 +57,18 @@ const copy = {
         q: "¿Atienden en inglés?",
         a: "Sí. Pablo, el fundador del estudio, habla inglés, así que puedes planear tu cita en inglés por WhatsApp.",
       },
+      {
+        q: "¿Duele hacerse un piercing?",
+        a: "Depende de la zona. La perforación en sí dura unos segundos; el lóbulo suele ser de las más tranquilas y el cartílago se siente un poco más. Te explicamos cada paso antes de empezar.",
+      },
+      {
+        q: "¿Cuánto tarda en sanar un piercing?",
+        a: "Es orientativo y cambia en cada persona: el lóbulo suele sanar en unas semanas, mientras que el cartílago (hélix, tragus, conch, daith) y el ombligo pueden tardar varios meses. Por eso es importante no cambiar la joya antes de tiempo.",
+      },
+      {
+        q: "¿Puedo ir si vivo en Jamundí, Palmira u otro municipio del Valle?",
+        a: "Sí. El estudio está en el sur de Cali, en Pampa Linda. Escríbenos por WhatsApp y coordinamos el día y la hora para que aproveches el viaje; si quieres, puedes hacerte también un tatuaje en la misma visita.",
+      },
     ],
     linksTitle: "También te puede interesar",
     links: [
@@ -119,6 +131,14 @@ const copy = {
       {
         q: "Do you speak English?",
         a: "Yes. Pablo, the studio's founder, speaks English, so you can plan your appointment in English on WhatsApp.",
+      },
+      {
+        q: "Does getting a piercing hurt?",
+        a: "It depends on the area. The piercing itself takes a few seconds; earlobes are usually among the easiest and cartilage feels a bit stronger. We explain every step before we start.",
+      },
+      {
+        q: "How long does a piercing take to heal?",
+        a: "It varies from person to person: earlobes usually heal in a few weeks, while cartilage (helix, tragus, conch, daith) and navel piercings can take several months. That is why you should not change the jewelry too early.",
       },
     ],
     linksTitle: "You may also like",
