@@ -1,4 +1,11 @@
 import Link from "next/link";
+import Image from "next/image";
+import poseidonBackImg from "@/components/portfolio/assets/realismo/realismo3.jpg";
+import hannyaBackImg from "@/components/home/LandingSection/assets/hero-espalda-hannya.jpg";
+import lionSleeveImg from "@/components/portfolio/assets/realismo/realismo2.jpg";
+import greekSleeveImg from "@/components/portfolio/assets/realismo/realismo10.jpg";
+
+const workImages = [poseidonBackImg, hannyaBackImg, lionSleeveImg, greekSleeveImg];
 
 const SITE = "https://www.legassystudio.com";
 const WA = "573103110611";
@@ -6,15 +13,35 @@ const WA = "573103110611";
 const copy = {
   en: {
     meta: {
-      title: "Get Tattooed in Cali, Colombia: Plan Your Tattoo Trip",
+      title: "Tattoo in Cali, Colombia | English-Speaking Studio | Legassy",
       description:
-        "Planning a tattoo trip to Colombia? Legassy Studio is a private studio in south Cali. English spoken, free WhatsApp consultation, reviews from travelers.",
+        "Getting a tattoo in Cali, Colombia? Legassy is a private studio in south Cali: English spoken, free WhatsApp quote, realism and fine line. Plan your trip.",
     },
-    h1: "Get tattooed in Cali, Colombia",
+    h1: "Tattoo in Cali, Colombia: plan your tattoo trip",
     intro:
-      "Legassy Studio is a private tattoo studio in south Cali. Clients travel from abroad for custom realism, fine line, anime and more. Pablo, our founder, speaks English, so you can plan everything in English on WhatsApp.",
+      "Legassy Studio is a private tattoo studio in south Cali. Clients travel from abroad for custom realism, fine line, anime and more.",
+    english: {
+      tag: "English spoken",
+      title: "Talk to us in English",
+      text: "Pablo, our founder, speaks English. Plan your idea, your quote and your session dates in English on WhatsApp.",
+    },
     cta: "Plan my tattoo trip on WhatsApp",
     waText: "Hi! I'm planning a trip to Cali and I'd like a free consultation for a tattoo. My travel dates are: ",
+    workTitle: "Large-scale work from our studio in Cali",
+    workText: "Full backs and full sleeves, all tattooed at our studio in south Cali.",
+    workAlts: [
+      "Full back realism tattoo of Poseidon, done at Legassy Studio in Cali, Colombia",
+      "Full back Hannya mask tattoo, done at Legassy Studio in Cali, Colombia",
+      "Full sleeve realism tattoo with a lion, done in Cali, Colombia",
+      "Full sleeve realism tattoo of Greek gods, done at Legassy Studio in Cali",
+    ],
+    workCta: "See the full portfolio",
+    costTitle: "How much does a tattoo cost in Colombia?",
+    costText: [
+      "There is no fixed price list, because every piece is custom. The price depends on four things: size, level of detail, placement on the body and how many sessions the piece needs.",
+      "Send us your idea, the size and the placement on WhatsApp and we'll give you a free quote before you book your flights, so you know the cost ahead of time.",
+    ],
+    costLink: { href: "/en/blog/how-much-does-a-tattoo-cost-in-cali-colombia", label: "Read the guide to tattoo prices in Cali" },
     stepsTitle: "How a tattoo trip to Cali works",
     steps: [
       { t: "Send your idea", p: "Message us on WhatsApp with references, placement, size and your travel dates. The consultation and the quote are free." },
@@ -49,7 +76,8 @@ const copy = {
     faqTitle: "Tattoo trip FAQ",
     faq: [
       { q: "Do you speak English?", a: "Yes. Pablo, the studio's founder, speaks English, so you can plan your tattoo in English on WhatsApp." },
-      { q: "How much does a tattoo cost in Cali?", a: "Every piece is quoted individually: size, detail and placement change the price. The consultation and the quote are free." },
+      { q: "How much does a tattoo cost in Colombia?", a: "Every piece is quoted individually: size, detail, placement and the number of sessions change the price. The consultation and the quote are free, so you can know the cost before you travel." },
+      { q: "How many days should I plan in Cali?", a: "It depends on the piece. A small tattoo usually fits in one session, while large pieces can take several. Tell us your travel dates and we'll plan the sessions around them." },
       { q: "Can I fly right after getting tattooed?", a: "Usually yes, but large pieces or long flights may need a few days. Read our guide on flying after a tattoo before you book your return flight." },
       { q: "Can I also get a piercing?", a: "Yes. We do all kinds of piercings at the same studio." },
     ],
@@ -67,9 +95,29 @@ const copy = {
     },
     h1: "Viaja a Cali a tatuarte",
     intro:
-      "Legassy Studio es un estudio privado de tatuajes en el sur de Cali. Hay clientes que viajan desde otras ciudades y países por piezas de realismo, línea fina, anime y más. También atendemos en inglés: Pablo, el fundador, habla inglés.",
+      "Legassy Studio es un estudio privado de tatuajes en el sur de Cali. Hay clientes que viajan desde otras ciudades y países por piezas de realismo, línea fina, anime y más.",
+    english: {
+      tag: "We speak English",
+      title: "También atendemos en inglés",
+      text: "Pablo, el fundador, habla inglés. Si vienes con alguien que no habla español, puede planear todo en inglés por WhatsApp.",
+    },
     cta: "Planear mi tatuaje por WhatsApp",
     waText: "¡Hola! Voy a viajar a Cali y quiero una asesoría gratis para un tatuaje. Mis fechas de viaje son: ",
+    workTitle: "Proyectos grandes de nuestro estudio en Cali",
+    workText: "Espaldas completas y mangas completas, todo tatuado en nuestro estudio en el sur de Cali.",
+    workAlts: [
+      "Espalda completa en realismo con Poseidón, hecha en Legassy Studio en Cali",
+      "Espalda completa con máscara Hannya, hecha en Legassy Studio en Cali",
+      "Manga completa en realismo con un león, hecha en Cali",
+      "Manga completa en realismo con dioses griegos, hecha en Legassy Studio en Cali",
+    ],
+    workCta: "Ver todo el portafolio",
+    costTitle: "¿Cuánto cuesta un tatuaje en Cali?",
+    costText: [
+      "No hay una lista de precios fija, porque cada pieza es personalizada. El precio depende de cuatro cosas: el tamaño, el nivel de detalle, la zona del cuerpo y cuántas sesiones necesita la pieza.",
+      "Envíanos tu idea, el tamaño y la zona por WhatsApp y te damos una cotización gratis antes de que compres tus vuelos, para que sepas el valor con tiempo.",
+    ],
+    costLink: { href: "/es/blog/cuanto-cuesta-un-tatuaje-en-cali", label: "Lee la guía de precios de tatuajes en Cali" },
     stepsTitle: "Cómo es viajar a Cali para tatuarte",
     steps: [
       { t: "Envíanos tu idea", p: "Escríbenos por WhatsApp con tus referencias, la zona, el tamaño y las fechas de tu viaje. La asesoría y la cotización son gratis." },
@@ -104,6 +152,7 @@ const copy = {
     faq: [
       { q: "¿Atienden en inglés?", a: "Sí. Pablo, el fundador del estudio, habla inglés." },
       { q: "¿Cuánto cuesta un tatuaje en Cali?", a: "Cada pieza se cotiza por separado: el tamaño, el detalle y la zona cambian el precio. La asesoría y la cotización son gratis." },
+      { q: "¿Cuántos días debo quedarme en Cali?", a: "Depende de la pieza. Un tatuaje pequeño suele hacerse en una sesión; las piezas grandes pueden necesitar varias. Cuéntanos tus fechas de viaje y organizamos las sesiones según ellas." },
       { q: "¿Puedo volar justo después de tatuarme?", a: "Por lo general sí, pero las piezas grandes o los vuelos largos pueden necesitar unos días. Lee nuestra guía antes de comprar tu vuelo de regreso." },
       { q: "¿También hacen piercing?", a: "Sí. Hacemos todo tipo de perforaciones en el mismo estudio." },
     ],
@@ -162,6 +211,21 @@ export default function TattooTripPage({ params: { locale } }) {
       <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">
         <h1 className="text-3xl font-bold md:text-5xl">{t.h1}</h1>
         <p className="mt-4 max-w-3xl text-lg">{t.intro}</p>
+        <div className="mt-6 flex max-w-3xl items-start gap-4 rounded-2xl border-2 border-[#D8CDBC] bg-black p-5 text-white shadow-lg md:items-center md:p-6">
+          <span aria-hidden="true" className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[#D8CDBC] text-black md:h-14 md:w-14">
+            <svg viewBox="0 0 24 24" className="h-6 w-6 md:h-7 md:w-7" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z" />
+              <path d="M8.5 10.5h7M8.5 14h4.5" />
+            </svg>
+          </span>
+          <div>
+            <span className="inline-block rounded-full bg-[#D8CDBC] px-3 py-0.5 text-xs font-bold uppercase tracking-wider text-black">
+              {t.english.tag}
+            </span>
+            <p className="mt-2 text-xl font-bold md:text-2xl">{t.english.title}</p>
+            <p className="mt-1 text-gray-300">{t.english.text}</p>
+          </div>
+        </div>
         <a
           href={waUrl}
           target="_blank"
@@ -171,6 +235,59 @@ export default function TattooTripPage({ params: { locale } }) {
         >
           {t.cta}
         </a>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">
+        <h2 className="text-2xl font-bold md:text-3xl">{t.workTitle}</h2>
+        <p className="mt-2 max-w-3xl text-gray-700">{t.workText}</p>
+        <div className="mt-6 grid grid-cols-2 gap-3 md:grid-cols-4">
+          {workImages.map((img, i) => (
+            <Link
+              key={t.workAlts[i]}
+              href={`/${locale === "en" ? "en" : "es"}/portfolio`}
+              data-cta="tattoo_trip_work_photo"
+              className="relative block aspect-[3/4] overflow-hidden rounded-xl bg-gray-300"
+            >
+              <Image
+                src={img}
+                alt={t.workAlts[i]}
+                fill
+                sizes="(min-width: 768px) 290px, 50vw"
+                className="object-cover transition-transform duration-500 hover:scale-105"
+              />
+            </Link>
+          ))}
+        </div>
+        <Link
+          href={`/${locale === "en" ? "en" : "es"}/portfolio`}
+          data-cta="tattoo_trip_portfolio"
+          className="mt-4 inline-block font-semibold underline underline-offset-4"
+        >
+          {t.workCta}
+        </Link>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">
+        <div className="rounded-2xl bg-black p-6 text-white md:p-8">
+          <h2 className="text-2xl font-bold md:text-3xl">{t.costTitle}</h2>
+          {t.costText.map((p) => (
+            <p key={p} className="mt-3 max-w-3xl text-gray-300">{p}</p>
+          ))}
+          <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
+            <a
+              href={waUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta="tattoo_trip_whatsapp_quote"
+              className="inline-flex w-fit rounded-full bg-white px-6 py-3 font-semibold text-black transition-colors hover:bg-gray-200"
+            >
+              {t.cta}
+            </a>
+            <Link href={t.costLink.href} className="font-semibold text-[#D8CDBC] underline underline-offset-4 hover:text-white">
+              {t.costLink.label}
+            </Link>
+          </div>
+        </div>
       </section>
 
       <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">

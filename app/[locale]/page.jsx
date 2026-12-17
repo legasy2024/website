@@ -47,7 +47,7 @@ const metadata = {
 
 const metadata_en = {
   title: "Legassy Studio - Premium Tattoo Studio in Cali, Colombia",
-  description: "Private tattoo studio in south Cali, Colombia. Realism, fine line, micro-realism and more. Free consultation and quote on WhatsApp.",
+  description: "English-speaking private tattoo studio in south Cali, Colombia. Realism, fine line and micro-realism. Free quote on WhatsApp, also for tattoo trips.",
   keywords: "tattoos, tattoo studio, tattoo, tattoo artists, realistic tattoo, blackwork, minimalist, lettering, custom tattoos, microrealism, illustrations",
   language: "en",
   subject: "Legassy Studio - Engraving a legacy in every stroke.",
