@@ -4,7 +4,10 @@ import poseidonBackImg from "@/components/portfolio/assets/realismo/realismo3.jp
 import hannyaBackImg from "@/components/home/LandingSection/assets/hero-espalda-hannya.jpg";
 import lionSleeveImg from "@/components/portfolio/assets/realismo/realismo2.jpg";
 import greekSleeveImg from "@/components/portfolio/assets/realismo/realismo10.jpg";
+import zeus326Img from "@/components/tattoo-trip/assets/326-zeus-lion-sleeve.jpg";
+import samurai326Img from "@/components/tattoo-trip/assets/326-samurai-geisha-sleeve.jpg";
 
+const sisterImages = [zeus326Img, samurai326Img];
 const workImages = [poseidonBackImg, hannyaBackImg, lionSleeveImg, greekSleeveImg];
 
 const SITE = "https://www.legassystudio.com";
@@ -64,6 +67,18 @@ const copy = {
       { q: "Having started out with a virtual appointment to propose my idea for my tattoo, I was able to ask questions and get set up with the right artist for my project.", by: "Javier Gallego, Google review" },
       { q: "Very professional, his artwork is outstanding, keeps all hygiene measures at top priority … surely will travel again back to get another art design.", by: "Felipe Rodriguez, Google review" },
     ],
+    sister: {
+      title: "326 Tattoo Studio, our sister studio for full sleeves",
+      text: [
+        "Pablo also owns 326 Tattoo Studio, in Villacolombia, Cali. It specializes in full sleeves in black and grey realism for people visiting the city.",
+        "A full sleeve there, outer and inner arm together, costs $1,500 to $2,000 USD. You can plan it in English.",
+      ],
+      link: { href: "https://tattooexpedition.com/cities/cali/", label: "See 326 Tattoo Studio: sleeves, price and address" },
+      alts: [
+        "Full sleeve with Zeus and a roaring lion, done at 326 Tattoo Studio in Cali, Colombia",
+        "Full sleeve with a samurai mask and a geisha, done at 326 Tattoo Studio in Cali, Colombia",
+      ],
+    },
     guidesTitle: "Guides for planning your trip",
     guides: [
       { href: "/en/blog/first-time-tattoo-tourist-read-this-before-booking", label: "First-time tattoo tourist? Read this before you book" },
@@ -140,6 +155,18 @@ const copy = {
       { q: "Viajé a Colombia de vacaciones y había visto en redes sociales muchos de los tatuajes realizados en Legassy, así que no podía perder la oportunidad de tatuarme.", by: "Fernanda Marín, reseña de Google" },
       { q: "Muy profesional, su arte es sobresaliente, mantiene todas las medidas de higiene como máxima prioridad … sin duda volveré a viajar para hacerme otro diseño.", by: "Felipe Rodriguez, reseña de Google (traducida del inglés)" },
     ],
+    sister: {
+      title: "326 Tattoo Studio, nuestro estudio hermano para mangas completas",
+      text: [
+        "Pablo también es dueño de 326 Tattoo Studio, en el barrio Villacolombia de Cali. Se especializa en mangas completas de realismo en negro y gris para quienes visitan la ciudad.",
+        "Allí la manga completa, externa e interna juntas, cuesta de 1.500 a 2.000 dólares. Atienden en español e inglés.",
+      ],
+      link: { href: "https://tattooexpedition.com/es/ciudades/cali/", label: "Conoce 326 Tattoo Studio: mangas, precio y dirección" },
+      alts: [
+        "Manga completa con Zeus y un león rugiendo, hecha en 326 Tattoo Studio en Cali",
+        "Manga completa con máscara samurái y geisha, hecha en 326 Tattoo Studio en Cali",
+      ],
+    },
     guidesTitle: "Guías para planear tu viaje",
     guides: [
       { href: "/es/blog/guia-primer-turista-tatuaje-lee-antes-de-reservar", label: "¿Primer viaje para tatuarte? Lee esto antes de reservar" },
@@ -326,6 +353,31 @@ export default function TattooTripPage({ params: { locale } }) {
               <figcaption className="mt-3 text-sm font-semibold text-gray-500">{r.by}</figcaption>
             </figure>
           ))}
+        </div>
+      </section>
+
+      <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">
+        <div className="grid gap-6 rounded-2xl bg-white p-6 md:grid-cols-2 md:items-center md:p-8">
+          <div>
+            <h2 className="text-2xl font-bold md:text-3xl">{t.sister.title}</h2>
+            {t.sister.text.map((p) => (
+              <p key={p} className="mt-3 text-gray-700">{p}</p>
+            ))}
+            <a
+              href={t.sister.link.href}
+              data-cta="tattoo_trip_326"
+              className="mt-5 inline-block font-semibold underline underline-offset-4"
+            >
+              {t.sister.link.label}
+            </a>
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            {sisterImages.map((img, i) => (
+              <div key={t.sister.alts[i]} className="relative aspect-[3/4] overflow-hidden rounded-xl bg-gray-300">
+                <Image src={img} alt={t.sister.alts[i]} fill sizes="(min-width: 768px) 270px, 50vw" className="object-cover" />
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
