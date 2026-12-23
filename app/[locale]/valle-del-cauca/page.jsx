@@ -30,7 +30,7 @@ const WORKS = [
   { src: `${R}/ganesha-pantorrilla-realismo-cali.jpg`, alt: { es: "Ganesha en realismo en la pantorrilla", en: "Ganesha realism tattoo on the calf" } },
   { src: `${L}/corazon-anatomico-linea-fina-cali.jpg`, alt: { es: "Corazón anatómico en línea fina", en: "Fine line anatomical heart" } },
   { src: `${R}/manga-elefante-tigre-realismo-cali.jpg`, alt: { es: "Manga de elefante y tigre en realismo", en: "Elephant and tiger realism sleeve" } },
-  { src: `${R}/espalda-poseidon-catrina-realismo-cali.jpg`, alt: { es: "Espalda con Poseidón y catrina en realismo", en: "Poseidon and catrina realism back piece" } },
+  { src: `${R}/espalda-poseidon-catrina-realismo-cali.jpg`, alt: { es: "Espalda con Poseidón y rostro de mujer en realismo", en: "Realism back piece with Poseidon and a woman's face" } },
   { src: `${L}/lettering-columna-linea-fina-cali.jpg`, alt: { es: "Lettering en línea fina sobre la columna", en: "Fine line lettering along the spine" } },
 ];
 

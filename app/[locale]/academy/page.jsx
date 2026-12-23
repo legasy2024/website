@@ -350,7 +350,7 @@ export default function AcademyPage({ params: { locale } }) {
   const content = locale === "en" ? pageContent.en : pageContent.es;
   // Docentes: solo los tatuadores del equipo (no recepción ni dirección).
   const teachers = (locale === "en" ? membersDataEn : membersDataEs).filter(
-    (member) => member.position === "Tatuador" || member.position === "Tattoo Artist"
+    (member) => /tatuador|tattoo artist/i.test(member.position)
   );
   const ctaUrl = whatsappUrl(content.whatsappText);
 
