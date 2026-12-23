@@ -23,9 +23,9 @@ const WHATSAPP = "573103110611";
 const whatsappUrl = (text) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
 
 const metadataEs = {
-  title: "Academia de tatuaje en Cali | Legassy Tattoo Academy",
+  title: "Curso de tatuajes en Cali, presencial 1 a 1 | Legassy",
   description:
-    "Curso de tatuaje 100% personalizado en Cali: 65 horas, 22 clases en 2 meses, kit profesional Royal y práctica en piel real dentro de un estudio activo.",
+    "Curso de tatuajes desde cero en Cali, Colombia: 65 horas, 22 clases en 2 meses, 1 a 1, kit Royal incluido y práctica en piel real en un estudio activo.",
   alternates: {
     canonical: `${SITE}/es/academy`,
     languages: { en: "/en/academy", es: "/es/academy", "x-default": "/es/academy" },
@@ -63,11 +63,11 @@ export async function generateMetadata({ params: { locale } }) {
 // Contenido tomado del documento oficial «Legassy Tattoo Academy 2026»
 const pageContent = {
   es: {
-    sectionTag: "LEGASSY TATTOO ACADEMY · CALI",
+    sectionTag: "CURSO DE TATUAJES · CALI, COLOMBIA",
     heroTitle: "No formamos aficionados.",
     heroTitleAccent: "Entrenamos a la próxima élite del tatuaje.",
     heroSubtitle:
-      "Un curso de tatuaje 100% personalizado, dentro de un estudio activo en el sur de Cali, con artistas que tatúan a diario.",
+      "Un curso de tatuajes presencial y 1 a 1, desde cero, dentro de un estudio activo en el sur de Cali. Son 65 horas en 22 clases durante 2 meses, con artistas que tatúan a diario.",
     heroPrimaryCta: "Quiero información",
     heroSecondaryCta: "Ver plan de estudios",
     whatsappText: "Hola! Vengo de la página de la academia y quisiera información sobre el curso de tatuaje",
@@ -160,10 +160,13 @@ const pageContent = {
     faqTitle: "Resolvemos tus dudas sobre el curso",
     faqs: [
       { q: "¿Necesito experiencia previa?", a: "No. Todos los grandes artistas empezaron desde cero: el curso arranca con dibujo y diseño, y avanza hasta tu primer proyecto en piel real." },
+      { q: "Vivo en otra ciudad de Colombia, ¿puedo hacer el curso?", a: "Sí. El curso es presencial, así que necesitas estar en Cali durante los 2 meses que dura. Son 22 clases: en promedio, entre 2 y 3 por semana. Escríbenos antes de reservar viaje o alojamiento y te contamos fechas y horarios disponibles." },
       { q: "¿Es presencial u online?", a: "Es presencial y 100% personalizado, en nuestro estudio del sur de Cali. La formación es 1 a 1 con nuestros artistas." },
       { q: "¿Cuánto dura el curso?", a: "65 horas de formación repartidas en 22 clases durante 2 meses." },
       { q: "¿Qué incluye?", a: "El Kit Profesional Royal (máquina inalámbrica, cartuchos clínicos e insumos premium), todo el material de práctica en piel sintética y la práctica final en piel real." },
       { q: "¿Cuánto cuesta y qué formas de pago hay?", a: "Tenemos beneficios con descuentos y diferentes métodos de pago. Escríbenos por WhatsApp y te contamos el valor y las opciones disponibles." },
+      { q: "¿De qué depende el precio de un curso de tatuajes en Colombia?", a: "De las horas de práctica, de cuántos alumnos hay por docente, de si el kit y los insumos están incluidos y de si practicas en piel real con supervisión. Pide siempre esos cuatro datos antes de comparar precios." },
+      { q: "¿Necesito una licencia para tatuar en Colombia?", a: "No existe una licencia individual de tatuador: lo que se regula es el establecimiento, que debe cumplir las normas sanitarias. Lo explicamos en nuestra guía sobre cómo ser tatuador en Colombia." },
       { q: "¿Dónde queda la academia?", a: "En Legassy Studio, en el sur de Cali: Calle 7 # 56-55, cerca de Mall Plaza y de la Plaza de Toros de Cañaveralejo." },
     ],
     finalCtaTitle: "Todos los grandes artistas empezaron desde cero.",
@@ -268,6 +271,7 @@ const pageContent = {
     faqTitle: "Your questions about the course",
     faqs: [
       { q: "Do I need previous experience?", a: "No. Every great artist started from zero: the course begins with drawing and design and builds up to your first real-skin project." },
+      { q: "I live in another city or country. Can I take the course?", a: "Yes. The course is in person, so you need to be in Cali for the 2 months it lasts. There are 22 classes, on average 2 to 3 a week. Message us before booking travel or accommodation and we will share the available dates and schedules." },
       { q: "Is it in person or online?", a: "It is in person and 100% personalized, at our studio in south Cali. Training is one-on-one with our artists." },
       { q: "How long is the course?", a: "65 hours of training across 22 classes over 2 months." },
       { q: "What is included?", a: "The Royal Professional Kit (wireless machine, clinical cartridges and premium supplies), all synthetic-skin practice materials and the final real-skin practice." },

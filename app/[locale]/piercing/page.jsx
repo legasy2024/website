@@ -12,16 +12,18 @@ const copy = {
     },
     h1: "Piercing en Cali",
     intro:
-      "En Legassy Studio, estudio de tatuajes y piercing en el sur de Cali, hacemos todo tipo de perforaciones: oreja, nariz, rostro, boca y cuerpo. Te asesoramos en la zona y la joya antes de empezar, y la asesoría es gratis por WhatsApp.",
+      "En Legassy Studio, estudio de tatuajes y piercing en el sur de Cali, hacemos todo tipo de perforaciones: oreja, nariz, rostro, boca y cuerpo. Te asesoramos en la zona y la joya antes de empezar, y la asesoría es gratis por WhatsApp. Aquí tienes cada zona con su tiempo de cicatrización y los cuidados.",
     cta: "Pedir asesoría de piercing",
     waText: "Hola! Vengo de la página de piercing y quisiera una asesoría.",
-    typesTitle: "Perforaciones que hacemos",
+    typesTitle: "Perforaciones que hacemos y cuánto tardan en sanar",
+    healLabel: "Cicatrización aproximada",
+    healSource: "Tiempos promedio según el manual de la Association of Professional Piercers. Cada cuerpo es distinto.",
     types: [
-      { zone: "Oreja", list: "Lóbulo, hélix, tragus, conch, daith, rook, industrial y más." },
-      { zone: "Nariz", list: "Aleta (nostril) y septum." },
-      { zone: "Rostro", list: "Ceja, labio y bridge." },
-      { zone: "Boca", list: "Lengua y labio (medusa, labret)." },
-      { zone: "Cuerpo", list: "Ombligo, pezón y otras perforaciones corporales." },
+      { zone: "Oreja", list: "Lóbulo, hélix, tragus, conch, daith, rook, industrial y más.", heal: "Lóbulo: 6 a 8 semanas. Cartílago (hélix, tragus, conch, daith, rook): 6 a 9 meses o más." },
+      { zone: "Nariz", list: "Aleta (nostril) y septum.", heal: "Septum: 6 a 8 semanas. Aleta: 3 a 4 meses o más." },
+      { zone: "Rostro", list: "Ceja, labio y bridge.", heal: "Labio: 2 a 3 meses. Bridge: 3 a 4 meses o más." },
+      { zone: "Boca", list: "Lengua y labio (medusa, labret).", heal: "Lengua: 6 a 8 semanas. Labio: 2 a 3 meses." },
+      { zone: "Cuerpo", list: "Ombligo, pezón y otras perforaciones corporales.", heal: "Ombligo: 6 a 9 meses o más. Pezón: de 3 a 9 meses o más." },
     ],
     typesNote: "¿Buscas una perforación que no está en la lista? Escríbenos y te contamos si es posible.",
     stepsTitle: "Cómo es el proceso",
@@ -33,7 +35,9 @@ const copy = {
     ],
     careTitle: "Cuidados básicos después de perforarte",
     care: [
-      "Lava la zona con suero fisiológico o el producto que te indiquemos, con las manos limpias.",
+      "Lava la zona con suero fisiológico estéril o el producto que te indiquemos, siempre con las manos limpias.",
+      "Seca con papel desechable, no con toalla de tela: guarda humedad y se engancha en la joya.",
+      "No duermas sobre el piercing nuevo, sobre todo si es de oreja.",
       "No gires ni cambies la joya hasta que la perforación haya cicatrizado.",
       "Evita piscinas, mar y jacuzzi durante las primeras semanas.",
       "Si notas enrojecimiento que aumenta, dolor fuerte o secreción, escríbenos o consulta a un médico.",
@@ -63,7 +67,15 @@ const copy = {
       },
       {
         q: "¿Cuánto tarda en sanar un piercing?",
-        a: "Es orientativo y cambia en cada persona: el lóbulo suele sanar en unas semanas, mientras que el cartílago (hélix, tragus, conch, daith) y el ombligo pueden tardar varios meses. Por eso es importante no cambiar la joya antes de tiempo.",
+        a: "Es orientativo y cambia en cada persona: el lóbulo, el septum y la lengua suelen tardar de 6 a 8 semanas; el cartílago de la oreja y el ombligo, de 6 a 9 meses o más. Por eso es importante no cambiar la joya antes de tiempo.",
+      },
+      {
+        q: "¿Cuándo puedo cambiar la joya de un piercing?",
+        a: "Cuando haya terminado de cicatrizar, no cuando deje de doler. Por fuera puede verse sano antes de estarlo por dentro. Si tienes dudas, escríbenos y te orientamos antes de cambiarla.",
+      },
+      {
+        q: "¿Qué piercing es más fácil de cuidar si es el primero?",
+        a: "El lóbulo de la oreja suele ser el más sencillo: cicatriza en menos tiempo que el cartílago y es fácil de limpiar. El ombligo y el cartílago piden más paciencia por el roce y los meses de cicatrización.",
       },
       {
         q: "¿Puedo ir si vivo en Jamundí, Palmira u otro municipio del Valle?",
@@ -90,13 +102,15 @@ const copy = {
       "At Legassy Studio, in south Cali, we do all kinds of piercings. We help you choose the placement and jewelry before we start, and the consultation on WhatsApp is free.",
     cta: "Ask about a piercing",
     waText: "Hi! I'm coming from your piercing page and I'd like a consultation.",
-    typesTitle: "Piercings we do",
+    typesTitle: "Piercings we do and how long they take to heal",
+    healLabel: "Approximate healing",
+    healSource: "Average times from the Association of Professional Piercers manual. Every body is different.",
     types: [
-      { zone: "Ear", list: "Lobe, helix, tragus, conch, daith, rook, industrial and more." },
-      { zone: "Nose", list: "Nostril and septum." },
-      { zone: "Face", list: "Eyebrow, lip and bridge." },
-      { zone: "Mouth", list: "Tongue and lip (medusa, labret)." },
-      { zone: "Body", list: "Navel, nipple and other body piercings." },
+      { zone: "Ear", list: "Lobe, helix, tragus, conch, daith, rook, industrial and more.", heal: "Lobe: 6 to 8 weeks. Cartilage (helix, tragus, conch, daith, rook): 6 to 9 months or longer." },
+      { zone: "Nose", list: "Nostril and septum.", heal: "Septum: 6 to 8 weeks. Nostril: 3 to 4 months or longer." },
+      { zone: "Face", list: "Eyebrow, lip and bridge.", heal: "Lip: 2 to 3 months. Bridge: 3 to 4 months or longer." },
+      { zone: "Mouth", list: "Tongue and lip (medusa, labret).", heal: "Tongue: 6 to 8 weeks. Lip: 2 to 3 months." },
+      { zone: "Body", list: "Navel, nipple and other body piercings.", heal: "Navel: 6 to 9 months or longer. Nipple: 3 to 9 months or longer." },
     ],
     typesNote: "Looking for a piercing that is not on the list? Message us and we will tell you if it is possible.",
     stepsTitle: "How it works",
@@ -108,7 +122,9 @@ const copy = {
     ],
     careTitle: "Basic piercing aftercare",
     care: [
-      "Clean the area with sterile saline or the product we recommend, with clean hands.",
+      "Clean the area with sterile saline or the product we recommend, always with clean hands.",
+      "Pat dry with disposable paper, not a cloth towel: it holds moisture and can snag the jewelry.",
+      "Do not sleep on a new piercing, especially on the ear.",
       "Do not twist or change the jewelry until the piercing has healed.",
       "Avoid pools, the ocean and hot tubs during the first weeks.",
       "If redness keeps increasing, the pain is strong or there is discharge, message us or see a doctor.",
@@ -138,7 +154,15 @@ const copy = {
       },
       {
         q: "How long does a piercing take to heal?",
-        a: "It varies from person to person: earlobes usually heal in a few weeks, while cartilage (helix, tragus, conch, daith) and navel piercings can take several months. That is why you should not change the jewelry too early.",
+        a: "It varies from person to person: lobes, septum and tongue usually take 6 to 8 weeks; ear cartilage and the navel take 6 to 9 months or longer. That is why you should not change the jewelry too early.",
+      },
+      {
+        q: "When can I change the jewelry?",
+        a: "When the piercing has fully healed, not when it stops hurting. It can look healed on the outside before it is healed inside. If you are unsure, message us before changing it.",
+      },
+      {
+        q: "Can I get a piercing while visiting Cali?",
+        a: "Yes, but plan around the aftercare: avoid pools, the ocean and hot tubs during the first weeks. If your trip includes a lot of swimming, leave the piercing for the last days.",
       },
     ],
     linksTitle: "You may also like",
@@ -231,10 +255,14 @@ export default function PiercingPage({ params: { locale } }) {
             <div key={item.zone} className="rounded-xl bg-white p-5">
               <dt className="font-semibold">{item.zone}</dt>
               <dd className="mt-1 text-gray-700">{item.list}</dd>
+              <dd className="mt-3 border-t border-gray-200 pt-3 text-sm text-gray-600">
+                <span className="font-semibold text-TextBlack">{t.healLabel}:</span> {item.heal}
+              </dd>
             </div>
           ))}
         </dl>
-        <p className="mt-4 text-gray-700">{t.typesNote}</p>
+        <p className="mt-4 text-sm text-gray-600">{t.healSource}</p>
+        <p className="mt-2 text-gray-700">{t.typesNote}</p>
       </section>
 
       <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">

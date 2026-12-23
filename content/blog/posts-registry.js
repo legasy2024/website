@@ -1104,7 +1104,7 @@ const blogPostsRegistry = [
       "es": "tatuajes-en-el-cuello-galeria",
       "en": "neck-tattoos-gallery-inspiration"
     },
-    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-cuello/01.jpg",
+    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-cuello/palabra-indeleble-hombro-cuello.jpg",
     "date": {
       "es": "15 de abril de 2026",
       "en": "April 15, 2026"
@@ -1142,7 +1142,7 @@ const blogPostsRegistry = [
       "es": "tatuajes-en-la-espalda-galeria",
       "en": "back-tattoos-gallery-inspiration"
     },
-    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-espalda/01.jpg",
+    "image": "/img/portfolio-blog/realismo-cali/espalda-poseidon-catrina-realismo-cali.jpg",
     "date": {
       "es": "15 de abril de 2026",
       "en": "April 15, 2026"
@@ -1275,7 +1275,7 @@ const blogPostsRegistry = [
       "es": "tatuajes-en-la-espalda-para-mujer-galeria",
       "en": "back-tattoos-for-women-gallery"
     },
-    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-espalda-mujer/01.jpg",
+    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-espalda-mujer/frase-columna-mariposas-linea-fina.jpg",
     "date": {
       "es": "15 de abril de 2026",
       "en": "April 15, 2026"
@@ -1313,7 +1313,7 @@ const blogPostsRegistry = [
       "es": "tatuajes-en-el-cuello-para-hombres-galeria",
       "en": "neck-tattoos-for-men-gallery"
     },
-    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-cuello-hombres/01.jpg",
+    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-cuello-hombres/mandala-loto-hombro-cuello-puntillismo.jpg",
     "date": {
       "es": "15 de abril de 2026",
       "en": "April 15, 2026"
@@ -2673,6 +2673,25 @@ const blogPostsRegistry = [
     },
     "published": true,
     "order": 355
+  },
+  {
+    "id": "large-tattoo-cost",
+    "category": "guides",
+    "slugs": {
+      "es": "cuanto-cuesta-un-tatuaje-de-manga-o-espalda-completa",
+      "en": "how-much-does-a-full-sleeve-or-full-back-tattoo-cost"
+    },
+    "image": "/img/portfolio-blog/galleries/gallery-tatuajes-espalda/espalda-completa-medusa-templo-griego.jpg",
+    "date": {
+      "es": "23 de diciembre de 2026",
+      "en": "December 23, 2026"
+    },
+    "label": {
+      "es": "Guía",
+      "en": "Guide"
+    },
+    "published": true,
+    "order": 356
   }
 ];
 

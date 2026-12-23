@@ -3,6 +3,23 @@ import CtaButton from "@/components/common/CtaButton/CtaButton";
 import Link from "next/link";
 import localFont from "next/font/local";
 
+// Galerías del blog por zona del cuerpo (las que más crecen en Google)
+const placementLinks = {
+  es: [
+    { href: "/es/blog/tatuajes-en-la-mano-galeria", label: "mano" },
+    { href: "/es/blog/tatuajes-para-mujer-en-la-muneca-galeria", label: "muñeca" },
+    { href: "/es/blog/tatuajes-para-mujer-en-el-brazo-galeria", label: "brazo" },
+    { href: "/es/blog/tatuajes-en-la-espalda-galeria", label: "espalda" },
+    { href: "/es/blog/tatuajes-en-la-pierna-galeria", label: "pierna" },
+  ],
+  en: [
+    { href: "/en/blog/forearm-tattoos-gallery-inspiration", label: "forearm" },
+    { href: "/en/blog/back-tattoos-gallery-inspiration", label: "back" },
+    { href: "/en/blog/leg-tattoos-gallery-inspiration", label: "leg" },
+    { href: "/en/blog/full-sleeve-tattoo-gallery-inspiration", label: "full sleeve" },
+  ],
+};
+
 const eagleFont = localFont({
   src: "../../../public/fonts/eagle/EagleHorizonP.ttf",
 });
@@ -73,6 +90,21 @@ function PortfolioSection({ translations, locale }) {
           >
             {locale === "en" ? "See small tattoo ideas for women →" : "Mira ideas de tatuajes pequeños para mujer →"}
           </Link>
+          <span className="mt-2 block text-sm">
+            {locale === "en" ? "By placement: " : "Por zona: "}
+            {(locale === "en" ? placementLinks.en : placementLinks.es).map((link, i) => (
+              <span key={link.href}>
+                {i > 0 && " · "}
+                <Link
+                  href={link.href}
+                  data-cta="home_portfolio_placement"
+                  className="inline-block py-1 underline underline-offset-4 hover:text-BgOrange"
+                >
+                  {link.label}
+                </Link>
+              </span>
+            ))}
+          </span>
         </p>
 
         <a
