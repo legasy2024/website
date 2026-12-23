@@ -1,0 +1,31 @@
+.course-ticker { animation: course-ticker 45s linear infinite; }
+.course-facts.is-live .course-fact { animation: course-fact-in 0.6s ease-out backwards; animation-delay: calc(var(--i) * 0.1s); }
+
+@keyframes course-ticker { to { transform: translateX(-50%); } }
+@keyframes course-fact-in { from { opacity: 0; transform: translateY(28px) scale(0.96); } }
+
+/* Escala de negros y grises de la marca, con el beige solo como acento */
+.fact-light { background: linear-gradient(145deg, #f2f2f2, #bdbdbd); color: #111; }
+.fact-graphite { background: linear-gradient(145deg, #2e2e2e, #121212); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.fact-steel { background: linear-gradient(145deg, #5c5c5c, #333); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.fact-black { background: linear-gradient(145deg, #1c1c1c, #000); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+
+.fact-icon { opacity: 0.35; }
+.fact-light .fact-icon { color: #555; animation: fact-draw 3.5s ease-in-out infinite; }
+.fact-graphite .fact-icon { color: #d8cdbc; animation: fact-spin 24s linear infinite; }
+.fact-steel .fact-icon { color: #d8cdbc; animation: fact-sway 5s ease-in-out infinite; }
+.fact-black .fact-icon { color: #d8cdbc; opacity: 0.6; animation: fact-float 4s ease-in-out infinite; }
+
+.fact-graphite .fact-dot, .fact-steel .fact-dot { color: #d8cdbc; }
+.fact-dot { background: currentColor; animation: fact-pulse 3s ease-in-out infinite; animation-delay: calc(var(--d) * 0.15s); }
+
+@keyframes fact-draw { 0%, 100% { transform: rotate(0) translate(0, 0); } 50% { transform: rotate(-10deg) translate(-8px, 6px); } }
+@keyframes fact-spin { to { transform: rotate(360deg); } }
+@keyframes fact-sway { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+@keyframes fact-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(9px); } }
+@keyframes fact-pulse { 0%, 60%, 100% { opacity: 0.35; } 25% { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .course-facts .fact-icon, .course-facts .fact-dot { animation: none; }
+  .course-ticker, .course-facts.is-live .course-fact { animation: none; }
+}

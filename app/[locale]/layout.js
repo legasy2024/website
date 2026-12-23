@@ -27,6 +27,7 @@ import WhatsAppFloatingButton from "@/components/common/WhatsAppFloatingButton";
 import MotionProvider from "@/components/common/MotionProvider";
 import i18nConfig from "@/i18nConfig";
 import { buildLocalBusinessSchema } from "@/lib/localBusinessSchema";
+import HideOnLanding from "@/components/common/HideOnLanding";
 import CtaTracker from "@/components/common/CtaTracker";
 
 // Lazy load Footer component
@@ -124,10 +125,10 @@ export default async function Layout({ children, params: { locale } }) {
             >
               {locale === "es" ? "Saltar al contenido" : "Skip to content"}
             </a>
-            <Navbar translations={navbarTranslations} />
+            <HideOnLanding><Navbar translations={navbarTranslations} /></HideOnLanding>
             <main id="main">{children}</main>
             <FooterLazyLoading translations={footerTranslations} locale={locale} navLinks={navbarTranslations} />
-            <WhatsAppFloatingButton />
+            <HideOnLanding><WhatsAppFloatingButton /></HideOnLanding>
           </MotionProvider>
           <Analytics />
           <SpeedInsights />

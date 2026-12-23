@@ -68,6 +68,13 @@ export default async function sitemap() {
       });
     }
 
+    // Landing del curso de 1 mes: solo existe en español
+    entries.push({
+      url: `${BASE_URL}/es/curso-de-tatuaje-cali`,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    });
+
     return entries;
   };
 

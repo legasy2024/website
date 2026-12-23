@@ -1,0 +1,20 @@
+/* Escala de negros y grises de la marca, con el beige solo como acento */
+.schedule-light { background: linear-gradient(145deg, #f2f2f2, #bdbdbd); color: #111; }
+.schedule-black { background: linear-gradient(145deg, #222, #000); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.schedule-steel { background: linear-gradient(145deg, #5c5c5c, #333); color: #fff; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+
+.schedule-icon { opacity: 0.28; }
+.schedule-light .schedule-icon { color: #666; animation: schedule-spin 28s linear infinite; }
+.schedule-black .schedule-icon { color: #d8cdbc; animation: schedule-glow 4s ease-in-out infinite; }
+.schedule-steel .schedule-icon { color: #d8cdbc; animation: schedule-sway 5s ease-in-out infinite; }
+
+.schedule-day { background: rgba(0, 0, 0, 0.1); }
+.schedule-day.is-on { background: #111; color: #fff; }
+.schedule-black .schedule-day, .schedule-steel .schedule-day { background: rgba(255, 255, 255, 0.1); }
+.schedule-black .schedule-day.is-on, .schedule-steel .schedule-day.is-on { background: #d8cdbc; color: #111; }
+
+@keyframes schedule-spin { to { transform: rotate(360deg); } }
+@keyframes schedule-glow { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.6; } }
+@keyframes schedule-sway { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(6deg); } }
+
+@media (prefers-reduced-motion: reduce) { .schedule-card .schedule-icon { animation: none; } }
