@@ -1,5 +1,7 @@
 'use client';
 
+import { usePathname } from "next/navigation";
+import { pageMessage, waLink } from "@/lib/whatsapp";
 import Button from "@/components/common/Button/Button";
 import Image from "next/image";
 import emblemImg from "../assets/emblem.svg";
@@ -11,6 +13,7 @@ const eagleFont = localFont({
 });
 
 function HeroContent( { translations } ) {
+  const whatsappUrl = waLink(pageMessage(usePathname() || ""));
   // Variants para las animaciones de texto
   const titleVariants = {
     hidden: { 
@@ -139,7 +142,7 @@ function HeroContent( { translations } ) {
           animate="visible"
           variants={buttonVariants}
           data-cta="home_hero_whatsapp"
-          href="https://wa.me/573103110611?text=Hola!%20Vengo%20de%20la%20página%20web,%20quisiera%20tener%20más%20información"
+          href={whatsappUrl}
           target="_blank"
         >
           <Button className="mt-6" color="default">

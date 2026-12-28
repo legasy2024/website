@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import TripForm from "@/components/tattoo-trip/TripForm";
 import poseidonBackImg from "@/components/portfolio/assets/realismo/realismo3.jpg";
 import hannyaBackImg from "@/components/home/LandingSection/assets/hero-espalda-hannya.jpg";
 import lionSleeveImg from "@/components/portfolio/assets/realismo/realismo2.jpg";
@@ -39,7 +40,7 @@ const copy = {
     costTitle: "How much does a tattoo cost in Colombia?",
     costText: [
       "There is no fixed price list, because every piece is custom. The price depends on four things: size, level of detail, placement on the body and how many sessions the piece needs.",
-      "Send us your idea, the size and the placement on WhatsApp and we'll give you a free quote before you book your flights, so you know the cost ahead of time.",
+      "Send us your idea, the size and the placement, by form or on WhatsApp, and we'll give you a free quote before you book your flights, so you know the cost ahead of time.",
     ],
     costLink: { href: "/en/blog/how-much-does-a-tattoo-cost-in-cali-colombia", label: "Read the guide to tattoo prices in Cali" },
     stepsTitle: "How a tattoo trip to Cali works",
@@ -233,10 +234,19 @@ export default function TattooTripPage({ params: { locale } }) {
           target="_blank"
           rel="noopener noreferrer"
           data-cta="tattoo_trip_whatsapp_top"
-          className="mt-6 inline-flex rounded-full bg-black px-6 py-3 font-semibold text-white transition-colors hover:bg-gray-800"
+          className="mr-3 mt-6 inline-flex rounded-full bg-black px-6 py-3 font-semibold text-white transition-colors hover:bg-gray-800"
         >
           {t.cta}
         </a>
+        {locale === "en" && (
+          <a
+            href="#quote"
+            data-cta="tattoo_trip_form_link"
+            className="mt-3 inline-flex rounded-full border border-black px-6 py-3 font-semibold transition-colors hover:bg-black hover:text-white sm:mt-6"
+          >
+            Get a quote by email
+          </a>
+        )}
       </section>
 
       <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">
@@ -270,25 +280,38 @@ export default function TattooTripPage({ params: { locale } }) {
       </section>
 
       <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">
-        <div className="rounded-2xl bg-black p-6 text-white md:p-8">
-          <h2 className="text-2xl font-bold md:text-3xl">{t.costTitle}</h2>
-          {t.costText.map((p) => (
-            <p key={p} className="mt-3 max-w-3xl text-gray-300">{p}</p>
-          ))}
-          <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-6">
-            <a
-              href={waUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-cta="tattoo_trip_whatsapp_quote"
-              className="inline-flex w-fit rounded-full bg-white px-6 py-3 font-semibold text-black transition-colors hover:bg-gray-200"
-            >
-              {t.cta}
-            </a>
-            <Link href={t.costLink.href} className="font-semibold text-[#D8CDBC] underline underline-offset-4 hover:text-white">
-              {t.costLink.label}
-            </Link>
+        <div
+          id="quote"
+          className={`scroll-mt-24 rounded-2xl bg-black p-6 text-white md:p-8 ${locale === "en" ? "grid gap-8 lg:grid-cols-[2fr_3fr] lg:gap-12" : ""}`}
+        >
+          <div>
+            <h2 className="text-2xl font-bold md:text-3xl">{t.costTitle}</h2>
+            {t.costText.map((p) => (
+              <p key={p} className="mt-3 max-w-3xl text-gray-300">{p}</p>
+            ))}
+            <div className={`mt-5 flex flex-col gap-4 ${locale === "en" ? "" : "sm:flex-row sm:items-center sm:gap-6"}`}>
+              {locale !== "en" && (
+              <a
+                href={waUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta="tattoo_trip_whatsapp_quote"
+                className="inline-flex w-fit rounded-full bg-white px-6 py-3 font-semibold text-black transition-colors hover:bg-gray-200"
+              >
+                {t.cta}
+              </a>
+              )}
+              <Link href={t.costLink.href} className="font-semibold text-[#D8CDBC] underline underline-offset-4 hover:text-white">
+                {t.costLink.label}
+              </Link>
+            </div>
           </div>
+          {locale === "en" && (
+            <div>
+              <h3 className="mb-4 text-xl font-bold">Tell us about your tattoo and your trip</h3>
+              <TripForm />
+            </div>
+          )}
         </div>
       </section>
 

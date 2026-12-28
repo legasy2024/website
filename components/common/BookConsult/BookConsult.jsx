@@ -1,4 +1,7 @@
 'use client'
+import { usePathname } from "next/navigation";
+import { pageMessage, waLink } from "@/lib/whatsapp";
+import Link from "next/link";
 import Button from "@/components/common/Button/Button";
 import PhoneForm from "@/components/common/PhoneForm/PhoneForm";
 import EmailForm from "@/components/common/EmailForm/EmailForm";
@@ -39,6 +42,7 @@ const staggerContainer = {
 };
 
 function BookConsult({ translations, locale = "es" }) {
+  const whatsappUrl = waLink(pageMessage(usePathname() || ""));
 
   const [currentMethod, setCurrentMethod] = useState("whatsapp");
 
@@ -91,7 +95,7 @@ function BookConsult({ translations, locale = "es" }) {
           className="md:ml-24"
           whileTap={{ scale: 0.97 }}
           data-cta="book_consult_whatsapp"
-          href="https://wa.me/573103110611?text=Hola!%20Vengo%20de%20la%20página%20web,%20quisiera%20tener%20más%20información"
+          href={whatsappUrl}
           target="_blank"
         >
           <Button className="w-full">{translations.cta}</Button>
@@ -146,7 +150,17 @@ function BookConsult({ translations, locale = "es" }) {
         {
           currentMethod === "whatsapp" ? (
             <PhoneForm confirm_phone_form={translations.confirm_phone_form} error_phone_form={translations.error_phone_form} className={"my-6"} />) : (
-            <EmailForm confirm_email_form={translations.confirm_email_form} error_email_form={translations.error_email_form} />
+            <>
+              <EmailForm confirm_email_form={translations.confirm_email_form} error_email_form={translations.error_email_form} />
+              {locale === "en" && (
+                <p className="mt-6">
+                  Traveling to Cali?{" "}
+                  <Link href="/en/tattoo-trip#quote" data-cta="book_consult_trip_form" className="font-semibold underline underline-offset-4">
+                    Send us your idea and travel dates
+                  </Link>
+                </p>
+              )}
+            </>
           )
         }
 
@@ -218,7 +232,7 @@ function BookConsult({ translations, locale = "es" }) {
                   <span className="text-xs text-gray-500 font-medium">WhatsApp / Tel:</span>
                   <a
                     data-cta="book_consult_phone_whatsapp"
-                    href="https://wa.me/573103110611?text=Hola!%20Vengo%20de%20la%20página%20web,%20quisiera%20tener%20más%20información"
+                    href={whatsappUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-block py-1 text-TextBlack font-semibold hover:text-BgOrange transition-colors"

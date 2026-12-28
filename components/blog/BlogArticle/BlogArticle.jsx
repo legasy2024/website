@@ -33,8 +33,9 @@ function buildToc(html = "") {
 
 const WHATSAPP_NUMBER = "573103110611";
 const WHATSAPP_MESSAGES = {
-  es: "Hola, vengo del sitio web (blog) y quisiera agendar una cita para tatuarme.",
-  en: "Hi, I'm coming from your website (blog) and I'd like to book a tattoo appointment.",
+  es: () => "Hola, vengo del sitio web (blog) y quisiera agendar una cita para tatuarme.",
+  // En inglés se nombra el artículo: así el estudio sabe qué tema trajo a la persona.
+  en: (title) => `Hi! I read "${title}" on your blog and I'd like a free quote for a tattoo. My idea is: `,
 };
 
 export default function BlogArticle({ content, locale, relatedPosts = [] }) {
@@ -62,7 +63,7 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
     ? toc.slice(0, -1)
     : toc;
   const tocTitle = locale === "es" ? "Contenido del post" : "In this post";
-  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(WHATSAPP_MESSAGES[locale] || WHATSAPP_MESSAGES.en)}`;
+  const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent((WHATSAPP_MESSAGES[locale] || WHATSAPP_MESSAGES.en)(title))}`;
 
   // Divide el contenido en la mitad (por H2) para insertar el CTA horizontal
   const h2Positions = [...html.matchAll(/<h2 id="/g)].map((m) => m.index);
@@ -200,23 +201,34 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
                     <p className="font-bold text-white text-lg">
                       {locale === "es"
                         ? "¿Listo para tu próximo tatuaje?"
-                        : "Ready for your next tattoo?"}
+                        : "Get a free quote in English"}
                     </p>
                     <p className="text-sm text-[#d5d5d5]">
                       {locale === "es"
                         ? "Solicita tu valoración y agenda tu cita con nuestros artistas en Cali."
-                        : "Request your consultation and book your appointment with our artists in Cali."}
+                        : "We're a tattoo studio in Cali, Colombia. Send your idea and travel dates, and we'll quote it before you book a flight."}
                     </p>
                   </div>
-                  <Link
-                    href={whatsappUrl}
-                    data-cta="blog_inline_whatsapp"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="shrink-0 text-center bg-[#A14E05] text-white font-medium py-2 px-6 rounded-lg transition-colors hover:bg-[#8a3f04]"
-                  >
-                    {locale === "es" ? "Agendar valoración" : "Book consultation"}
-                  </Link>
+                  <div className="flex shrink-0 flex-col gap-2">
+                    <Link
+                      href={whatsappUrl}
+                      data-cta="blog_inline_whatsapp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-center bg-[#A14E05] text-white font-medium py-2 px-6 rounded-lg transition-colors hover:bg-[#8a3f04]"
+                    >
+                      {locale === "es" ? "Agendar valoración" : "Message us on WhatsApp"}
+                    </Link>
+                    {locale === "en" && (
+                      <Link
+                        href="/en/tattoo-trip#quote"
+                        data-cta="blog_inline_trip_form"
+                        className="text-center border border-white/40 text-white font-medium py-2 px-6 rounded-lg transition-colors hover:bg-white/10"
+                      >
+                        Use the email form
+                      </Link>
+                    )}
+                  </div>
                 </div>
                 <article
                   className={`${styles.blogContent} text-base leading-relaxed text-[#2a2a2a]`}

@@ -163,7 +163,7 @@ export default async function Portfolio({ params: { locale } }) {
         <WhyGetTattoo translations={whyGetTattooTranslations}></WhyGetTattoo>
         <DoYouWantToWork translations={DoYouWantToWorkTranslations}></DoYouWantToWork>
         <section className="w-full flex flex-col items-center">
-          <BookConsult translations={BookConsultTranslations}></BookConsult>
+          <BookConsult translations={BookConsultTranslations} locale={locale}></BookConsult>
         </section>
       </TranslationsProvider>
     </div>

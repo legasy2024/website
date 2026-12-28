@@ -3,6 +3,8 @@
 import TranslationsProvider from "@/TranslationsProvider";
 import initTranslations from "@/i18n";
 import Link from "next/link";
+import Image from "next/image";
+import { waLink } from "@/lib/whatsapp";
 
 
 //Components
@@ -41,8 +43,8 @@ const metadata = {
 };
 
 const metadata_en = {
-  title: "Tattoo Portfolio in Cali, Colombia | Legassy Studio",
-  description: "Legassy Studio's tattoo portfolio from south Cali, Colombia: realism, surrealism, fine line, micro-realism, anime and pointillism by our artists.",
+  title: "Tattoo Portfolio: Sleeves, Back Pieces & Realism | Legassy",
+  description: "Full back pieces, full sleeves and black and grey realism tattooed at Legassy Studio in Cali, Colombia. See each project and get a free quote in English.",
   keywords: "tattoo portfolio, realism tattoos Cali, fine line tattoos Cali, micro-realism, surrealism, anime, pointillism, Cali tattoo artists",
   language: "en",
   subject: "Legassy Studio Tattoo Portfolio - Artistic Diversity and Creative Expression",
@@ -68,6 +70,46 @@ const metadata_en = {
       siteName: "Legassy Studio"
   }
 };
+
+const REALISM = "/img/portfolio-blog/realismo-cali";
+const BACKS = "/img/portfolio-blog/galleries/gallery-tatuajes-espalda";
+
+// Proyectos grandes para quien viaja desde el exterior (solo en inglés).
+const projectGroups = [
+  {
+    title: "Full back pieces",
+    text: "The back is the largest flat surface on the body, so it can hold two or three main figures and a full scene behind them. Each of these six reads as a single composition.",
+    link: { href: "/en/blog/back-tattoos-gallery-inspiration", label: "More back tattoos" },
+    items: [
+      { src: `${REALISM}/espalda-poseidon-catrina-realismo-cali.jpg`, title: "Poseidon and trident", text: "The trident runs down the spine and splits the back between Poseidon and a woman with snakes.", alt: "Full back black and grey tattoo of Poseidon, a trident and a woman with snakes" },
+      { src: `${REALISM}/espalda-hannya-black-grey-cali.jpg`, title: "Hannya mask", text: "A single oversized mask that uses the whole back, with high contrast you can read from far away.", alt: "Full back Hannya mask tattoo in black and grey" },
+      { src: `${BACKS}/espalda-completa-medusa-templo-griego.jpg`, title: "Medusa and Greek temple", text: "Two profiles face each other above a temple, with the light placed on the spine.", alt: "Full back tattoo of Medusa, a classical bust and a Greek temple" },
+      { src: `${BACKS}/espalda-completa-leones-arcangel-realismo.jpg`, title: "Lion, cub and archangel", text: "Large portraits on the shoulder blades and small, detailed scenes on the lower back.", alt: "Full back realism tattoo with a lion, a cub and an archangel" },
+      { src: `${BACKS}/espalda-completa-leon-crucifixion-realismo.jpg`, title: "Lion and crucifixion", text: "A religious piece that joins a lion, the cross and a dove in one scene.", alt: "Religious full back tattoo with a lion, the crucifixion and a dove" },
+      { src: `${BACKS}/espalda-completa-dragon-samurai-puente.jpg`, title: "Dragon and samurai", text: "The dragon is built from open skin, against dark shading, a sword and a bridge.", alt: "Full back tattoo with a dragon, a sword and a samurai on a bridge" },
+    ],
+  },
+  {
+    title: "Full sleeves",
+    text: "On a sleeve the main figure usually sits on the shoulder, where there is more space, and the design turns with the arm down to the wrist.",
+    link: { href: "/en/blog/how-much-does-a-full-sleeve-or-full-back-tattoo-cost", label: "What a full sleeve costs" },
+    items: [
+      { src: `${REALISM}/manga-poseidon-flores-realismo-cali.jpg`, title: "Poseidon with flowers", text: "Flowers soften the step from the portrait on the shoulder to the forearm.", alt: "Full realism sleeve of Poseidon with flowers" },
+      { src: `${REALISM}/manga-elefante-tigre-realismo-cali.jpg`, title: "Elephant and tiger", text: "Two animals share one arm, joined by a natural background.", alt: "Full black and grey sleeve with an elephant and a tiger" },
+      { src: `${REALISM}/manga-leon-realismo-cali.jpg`, title: "Roaring lion", text: "The open mouth follows the curve of the shoulder, with more figures below.", alt: "Black and grey realism sleeve with a roaring lion" },
+      { src: `${REALISM}/manga-leon-guerrero-realismo-cali.jpg`, title: "Lion, compass and warrior", text: "Three figures from shoulder to wrist, separated by a compass star.", alt: "Realism sleeve with a lion, a compass star and a warrior" },
+    ],
+  },
+  {
+    title: "Calf realism",
+    text: "A calf piece shows the same level of detail in less space, which makes it easier to fit into a shorter trip.",
+    link: { href: "/en/blog/leg-tattoos-gallery-inspiration", label: "More leg tattoos" },
+    items: [
+      { src: `${REALISM}/ganesha-pantorrilla-realismo-cali.jpg`, title: "Ganesha", text: "Ornament and soft shading wrapped around the calf.", alt: "Black and grey realism Ganesha tattoo on the calf" },
+      { src: `${REALISM}/rostro-ojo-verde-pantorrilla-cali.jpg`, title: "Portrait with a green eye", text: "Black and grey with one touch of color where you look first.", alt: "Realistic calf tattoo of a face with a green eye" },
+    ],
+  },
+];
 
 const localContent = {
   es: {
@@ -140,6 +182,52 @@ export default async function Portfolio({ params: { locale } }) {
         <Container translations={ContentTranslations} locale={locale} />
         <section className="w-full bg-[#111] px-5 py-14 text-white desktop:px-24">
           <div className="mx-auto w-full desktop:max-w-[1200px]">
+            {locale === "en" && (
+              <div className="mb-16">
+                <h2 className="text-2xl font-bold md:text-3xl">Large projects, piece by piece</h2>
+                <p className="mt-3 max-w-3xl text-gray-300">
+                  Full backs and sleeves are the kind of project worth planning a trip around. All of these were tattooed at our studio in Cali, Colombia.
+                </p>
+                {projectGroups.map((group) => (
+                  <div key={group.title} className="mt-10">
+                    <h3 className="text-xl font-bold">{group.title}</h3>
+                    <p className="mt-2 max-w-3xl text-gray-300">{group.text}</p>
+                    <ul className="-mx-5 mt-5 flex snap-x scroll-px-5 gap-4 overflow-x-auto px-5 pb-4 [scrollbar-color:#D8CDBC_#2a2a2a] [scrollbar-width:thin] desktop:mx-0 desktop:scroll-px-0 desktop:px-0">
+                      {group.items.map((item) => (
+                        <li key={item.src} className="w-[70%] shrink-0 snap-start sm:w-[280px]">
+                          <div className="relative aspect-[3/4] overflow-hidden rounded-xl bg-[#222]">
+                            <Image src={item.src} alt={item.alt} fill sizes="(min-width: 640px) 280px, 70vw" className="object-cover" />
+                          </div>
+                          <p className="mt-3 font-semibold">{item.title}</p>
+                          <p className="mt-1 text-sm text-gray-400">{item.text}</p>
+                        </li>
+                      ))}
+                    </ul>
+                    <Link href={group.link.href} className="mt-3 inline-block font-semibold text-[#D8CDBC] underline underline-offset-4 hover:text-white">
+                      {group.link.label}
+                    </Link>
+                  </div>
+                ))}
+                <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+                  <Link
+                    href="/en/tattoo-trip#quote"
+                    data-cta="portfolio_trip_form"
+                    className="rounded-full bg-[#D8CDBC] px-6 py-3 text-center font-semibold text-black transition-colors hover:bg-white"
+                  >
+                    Get a free quote for my project
+                  </Link>
+                  <a
+                    href={waLink("Hi! I saw a large project in your portfolio and I'd like a free quote. My idea is: ")}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cta="portfolio_projects_whatsapp"
+                    className="rounded-full border border-white/40 px-6 py-3 text-center font-semibold transition-colors hover:bg-white/10"
+                  >
+                    Message us on WhatsApp
+                  </a>
+                </div>
+              </div>
+            )}
             <h2 className="text-2xl font-bold md:text-3xl">{local.title}</h2>
             {local.paragraphs.map((text) => (
               <p key={text} className="mt-3 max-w-3xl text-gray-300">{text}</p>

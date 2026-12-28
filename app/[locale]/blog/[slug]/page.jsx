@@ -222,7 +222,7 @@ export default async function BlogPostPage({ params: { locale, slug } }) {
         <DoYouWantToBe translations={DoYouWantToBeTranslations} />
         <DoYouWantToWork translations={DoYouWantToWorkTranslations} />
         <div className="flex flex-col items-center w-full">
-          <BookConsult translations={BookConsultTranslations} />
+          <BookConsult translations={BookConsultTranslations} locale={locale} />
         </div>
       </TranslationsProvider>
     </>

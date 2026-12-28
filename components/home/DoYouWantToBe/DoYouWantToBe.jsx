@@ -1,5 +1,7 @@
 'use client'
 
+import { usePathname } from "next/navigation";
+import { pageMessage, waLink } from "@/lib/whatsapp";
 import "./DoYouWantToBe.css";
 import localFont from "next/font/local";
 import calendarIcon from "./assets/calendar.svg";
@@ -16,6 +18,7 @@ const eagleFont = localFont({
 });
 
 function DoYouWantToBe({ translations }) {
+  const whatsappUrl = waLink(pageMessage(usePathname() || ""));
   const sectionRef = useRef(null);
   const isInView = useInView(sectionRef, { once: true, amount: 0.3 });
 
@@ -136,7 +139,7 @@ function DoYouWantToBe({ translations }) {
                 }
               }}
               data-cta="do_you_want_to_be_whatsapp"
-              href="https://wa.me/573103110611?text=Hola!%20Vengo%20de%20la%20página%20web,%20quisiera%20tener%20más%20información"
+              href={whatsappUrl}
               target="_blank"
             >
               <Button className="px-2  z-10">
