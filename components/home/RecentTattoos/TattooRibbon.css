@@ -1,0 +1,54 @@
+.tattoo-ribbon {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+}
+
+.tattoo-ribbon-track {
+  display: flex;
+  width: max-content;
+  animation: tattoo-ribbon 55s linear infinite;
+}
+
+.tattoo-ribbon:hover .tattoo-ribbon-track,
+.tattoo-ribbon:focus-visible .tattoo-ribbon-track {
+  animation-play-state: paused;
+}
+
+/* El espacio final de cada grupo hace que el ciclo cierre sin salto */
+.tattoo-ribbon-group {
+  display: flex;
+  gap: 12px;
+  padding-right: 12px;
+}
+
+.tattoo-ribbon-item {
+  position: relative;
+  flex: 0 0 auto;
+  width: 170px;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+@media (min-width: 768px) {
+  .tattoo-ribbon-item {
+    width: 240px;
+  }
+}
+
+@keyframes tattoo-ribbon {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tattoo-ribbon {
+    overflow-x: auto;
+  }
+
+  .tattoo-ribbon-track {
+    animation: none;
+  }
+}

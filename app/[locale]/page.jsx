@@ -14,6 +14,7 @@ const ShortsGallery = dynamic(() => import("@/components/home/ShortsGallery/Shor
 const BookConsult = dynamic(() => import("@/components/common/BookConsult/BookConsult"));
 const FaqSection = dynamic(() => import("@/components/home/FaqSection/FaqSection"));
 import LocalLinks from "@/components/home/LocalLinks";
+import ConsultPhotos from "@/components/home/RecentTattoos/ConsultPhotos";
 
 //Diferent namespaces
 const i18nNameSpaces = ["home", "navbar", "experience", "help", "projects"];
@@ -230,7 +231,7 @@ export default async function Home({ params: { locale } }) {
         <OurStudio translations={ourStudioTranslations}></OurStudio> 
         <ShortsGallery translations={shortsGalleryTranslations}></ShortsGallery>
         <div className="flex flex-col items-center w-full">
-          <BookConsult translations={BookConsultTranslations} locale={locale}></BookConsult>
+          <BookConsult translations={BookConsultTranslations} locale={locale} photos={<ConsultPhotos locale={locale} />}></BookConsult>
         </div>
         <FaqSection translations={faqTranslations}></FaqSection>
         <LocalLinks locale={locale} />

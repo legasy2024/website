@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { caliGuides } from "@/lib/localGuides";
+import TattooRibbon from "@/components/home/RecentTattoos/TattooRibbon";
 
 const copy = {
   es: {
@@ -30,7 +31,9 @@ export default function LocalLinks({ locale = "es" }) {
   const t = copy[locale] || copy.es;
 
   return (
-    <section className="w-full bg-[#111] px-5 py-14 text-white desktop:px-24">
+    <section className="w-full bg-[#111] pb-14 pt-3 text-white">
+      <TattooRibbon locale={locale} />
+      <div className="px-5 pt-12 desktop:px-24">
       <div className="mx-auto w-full desktop:max-w-[1200px]">
         <h2 className="text-2xl font-bold md:text-3xl">{t.title}</h2>
         <p className="mt-3 max-w-3xl text-gray-300">{t.text}</p>
@@ -66,6 +69,7 @@ export default function LocalLinks({ locale = "es" }) {
             </li>
           ))}
         </ul>
+      </div>
       </div>
     </section>
   );

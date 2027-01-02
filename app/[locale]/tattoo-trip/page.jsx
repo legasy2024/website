@@ -86,6 +86,7 @@ const copy = {
     guides: [
       { href: "/en/blog/first-time-tattoo-tourist-read-this-before-booking", label: "First-time tattoo tourist? Read this before you book" },
       { href: "/en/blog/cali-vs-medellin-for-a-tattoo-trip", label: "Cali vs. Medellín for a tattoo" },
+      { href: "/en/blog/things-to-do-in-cali-colombia-tattoo-trip", label: "10 things to do in Cali on a tattoo trip" },
       { href: "/en/blog/tattoo-prices-medellin-vs-cali", label: "Tattoo prices in Medellín vs. Cali" },
       { href: "/en/blog/how-long-should-a-tattoo-trip-be-sessions-vs-sightseeing", label: "How long should a tattoo trip be?" },
       { href: "/en/blog/real-cost-breakdown-tattoo-trip-flights-hotel-ink", label: "The real cost of a tattoo trip" },
@@ -176,6 +177,7 @@ const copy = {
     guides: [
       { href: "/es/blog/guia-primer-turista-tatuaje-lee-antes-de-reservar", label: "¿Primer viaje para tatuarte? Lee esto antes de reservar" },
       { href: "/es/blog/cali-o-medellin-para-tatuarte", label: "¿Cali o Medellín para tatuarte?" },
+      { href: "/es/blog/que-hacer-en-cali-si-vienes-a-tatuarte", label: "Qué hacer en Cali si vienes a tatuarte" },
       { href: "/es/blog/precios-de-tatuajes-medellin-vs-cali", label: "Precios de tatuajes: Medellín vs. Cali" },
       { href: "/es/blog/cuanto-debe-durar-un-viaje-de-tatuajes-sesiones-vs-turismo", label: "¿Cuánto debe durar un viaje de tatuajes?" },
       { href: "/es/blog/cuanto-cuesta-viaje-de-tatuajes-vuelos-hotel-tinta", label: "Cuánto cuesta un viaje de tatuajes" },

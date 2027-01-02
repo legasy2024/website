@@ -41,7 +41,7 @@ const staggerContainer = {
   }
 };
 
-function BookConsult({ translations, locale = "es" }) {
+function BookConsult({ translations, locale = "es", photos = null }) {
   const whatsappUrl = waLink(pageMessage(usePathname() || ""));
 
   const [currentMethod, setCurrentMethod] = useState("whatsapp");
@@ -102,9 +102,11 @@ function BookConsult({ translations, locale = "es" }) {
         </motion.a>
       </motion.div>
 
+      <div className={photos ? "lg:flex lg:items-center lg:justify-between lg:gap-10" : undefined}>
+      <div>
       <motion.p
         variants={fadeInUp}
-        className="my-6 mt-20"
+        className={photos ? "my-6 mt-12 lg:mt-20" : "my-6 mt-20"}
       >
         {translations.contact_text}
       </motion.p>
@@ -165,6 +167,9 @@ function BookConsult({ translations, locale = "es" }) {
         }
 
       </motion.div>
+      </div>
+      {photos}
+      </div>
 
       {/* NAP & Location Card with Embedded Google Map */}
       <motion.div

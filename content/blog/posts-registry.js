@@ -2662,7 +2662,7 @@ const blogPostsRegistry = [
       "es": "cali-o-medellin-para-tatuarte",
       "en": "cali-vs-medellin-for-a-tattoo-trip"
     },
-    "image": "/img/portfolio-blog/realismo-cali/manga-leon-realismo-cali.jpg",
+    "image": "/img/portfolio-blog/recientes/manga-guerrera-leon-zeus.jpg",
     "date": {
       "es": "17 de noviembre de 2026",
       "en": "November 17, 2026"
@@ -2700,7 +2700,7 @@ const blogPostsRegistry = [
       "es": "precios-de-tatuajes-medellin-vs-cali",
       "en": "tattoo-prices-medellin-vs-cali"
     },
-    "image": "/img/portfolio-blog/medellin/espalda-completa-hannya.jpg",
+    "image": "/img/portfolio-blog/recientes/manga-al-capone-chicago.jpg",
     "date": {
       "es": "2 de enero de 2027",
       "en": "January 2, 2027"
@@ -2719,7 +2719,7 @@ const blogPostsRegistry = [
       "es": "de-medellin-a-cali-itinerario-para-tatuarte",
       "en": "medellin-to-cali-tattoo-itinerary"
     },
-    "image": "/img/portfolio-blog/medellin/manga-completa-dioses-griegos.jpg",
+    "image": "/img/portfolio-blog/recientes/manga-angel-leon.jpg",
     "date": {
       "es": "2 de enero de 2027",
       "en": "January 2, 2027"
@@ -2730,6 +2730,25 @@ const blogPostsRegistry = [
     },
     "published": true,
     "order": 358
+  },
+  {
+    "id": "things-to-do-cali-tattoo-trip",
+    "category": "guides",
+    "slugs": {
+      "es": "que-hacer-en-cali-si-vienes-a-tatuarte",
+      "en": "things-to-do-in-cali-colombia-tattoo-trip"
+    },
+    "image": "/img/portfolio-blog/medellin/espalda-completa-guerrera-dragon.jpg",
+    "date": {
+      "es": "2 de enero de 2027",
+      "en": "January 2, 2027"
+    },
+    "label": {
+      "es": "Viajes",
+      "en": "Travel"
+    },
+    "published": true,
+    "order": 359
   }
 ];
 

@@ -58,6 +58,18 @@ import realismo56 from "../../../portfolio/thumbs/realismo/realismo56.jpg"
 import realismo57 from "../../../portfolio/thumbs/realismo/realismo57.jpg"
 import realismo58 from "../../../portfolio/thumbs/realismo/realismo58.jpg"
 import realismo59 from "../../../portfolio/thumbs/realismo/realismo59.jpg"
+import realismo60 from "../../../portfolio/thumbs/realismo/realismo60.jpg"
+import realismo61 from "../../../portfolio/thumbs/realismo/realismo61.jpg"
+import realismo62 from "../../../portfolio/thumbs/realismo/realismo62.jpg"
+import realismo63 from "../../../portfolio/thumbs/realismo/realismo63.jpg"
+import realismo64 from "../../../portfolio/thumbs/realismo/realismo64.jpg"
+import realismo65 from "../../../portfolio/thumbs/realismo/realismo65.jpg"
+import realismo66 from "../../../portfolio/thumbs/realismo/realismo66.jpg"
+import realismo67 from "../../../portfolio/thumbs/realismo/realismo67.jpg"
+import realismo68 from "../../../portfolio/thumbs/realismo/realismo68.jpg"
+import realismo69 from "../../../portfolio/thumbs/realismo/realismo69.jpg"
+import realismo70 from "../../../portfolio/thumbs/realismo/realismo70.jpg"
+import realismo71 from "../../../portfolio/thumbs/realismo/realismo71.jpg"
 /* Surrealismo */
 import surrealismo1 from "../../../portfolio/thumbs/surrealismo/surrealismo1.jpg"
 import surrealismo2 from "../../../portfolio/thumbs/surrealismo/surrealismo2.JPEG"
@@ -150,7 +162,7 @@ import libre2 from "../../../portfolio/thumbs/libre/libre2.JPEG"
 import libre3 from "../../../portfolio/thumbs/libre/libre3.JPEG"
 
 export const imageByStyles = {
-    'realismo': [realismo53, realismo51, realismo54, realismo56, realismo48, realismo49, realismo57, realismo50, realismo52, realismo58, realismo55, realismo1, realismo59, realismo2, realismo4, realismo3, realismo6, realismo7, realismo5, realismo8, realismo9, realismo10, realismo11, realismo12, realismo13, realismo14, realismo15, realismo16, realismo17, realismo18, realismo19, realismo20, realismo21, realismo22, realismo23, realismo24, realismo25, realismo26, realismo27, realismo28, realismo29, realismo30, realismo31, realismo32, realismo33, realismo34, realismo35, realismo36, realismo37, realismo38, realismo39, realismo40, realismo41, realismo42, realismo43, realismo44, realismo45, realismo46, realismo47],
+    'realismo': [realismo71, realismo58, realismo65, realismo57, realismo70, realismo59, realismo69, realismo56, realismo66, realismo55, realismo68, realismo53, realismo67, realismo54, realismo63, realismo49, realismo64, realismo51, realismo60, realismo50, realismo62, realismo52, realismo61, realismo48, realismo1, realismo2, realismo4, realismo3, realismo6, realismo7, realismo5, realismo8, realismo9, realismo10, realismo11, realismo12, realismo13, realismo14, realismo15, realismo16, realismo17, realismo18, realismo19, realismo20, realismo21, realismo22, realismo23, realismo24, realismo25, realismo26, realismo27, realismo28, realismo29, realismo30, realismo31, realismo32, realismo33, realismo34, realismo35, realismo36, realismo37, realismo38, realismo39, realismo40, realismo41, realismo42, realismo43, realismo44, realismo45, realismo46, realismo47],
     'surrealismo': [surrealismo12, surrealismo11, surrealismo10, surrealismo9, surrealismo8, surrealismo7, surrealismo6, surrealismo5, surrealismo4, surrealismo3, surrealismo2, surrealismo1],
     "linea_fina": [lineaFina24, lineaFina25, lineaFina26, lineaFina27, lineaFina28, lineaFina29, lineaFina30, lineaFina31, lineaFina32, lineaFina33, lineaFina34, lineaFina35, lineaFina36, lineaFina37, lineaFina38, lineaFina23, lineaFina22, lineaFina21, lineaFina20, lineaFina19, lineaFina18, lineaFina17, lineaFina16, lineaFina15, lineaFina14, lineaFina13, lineaFina12, lineaFina11, lineaFina10, lineaFina9, lineaFina8, lineaFina1, lineaFina4, lineaFina3, lineaFina5, lineaFina7],
     "microrealismo": [microrealismo10, microrealismo9, microrealismo8, microrealismo7, microrealismo6, microrealismo5, microrealismo4, microrealismo3, microrealismo2, microrealismo1],
