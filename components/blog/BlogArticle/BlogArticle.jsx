@@ -105,7 +105,27 @@ export default function BlogArticle({ content, locale, relatedPosts = [] }) {
         {/* Tarjeta blanca de lectura */}
         <div className="bg-white text-[#1a1a1a] rounded-xl p-5 md:p-10">
         {/* Galería: va primero para que se vean los tatuajes antes del texto */}
-        {gallery?.items?.length > 0 && (
+        {gallery?.layout === "strip" && (
+          <section className="mb-10">
+            <p className="mb-3 font-bold text-[#111]">{gallery.title}</p>
+            <div className={styles.strip} role="group" tabIndex={0} aria-label={gallery.title}>
+              {gallery.items.map((item, index) => (
+                <figure key={item.image}>
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    width={720}
+                    height={960}
+                    loading={index < 2 ? "eager" : "lazy"}
+                    sizes="(max-width: 767px) 70vw, 270px"
+                  />
+                  <figcaption>{item.title}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
+        {gallery?.layout !== "strip" && gallery?.items?.length > 0 && (
           <section className="mb-12">
             {gallery.title && (
               <h2 className="text-2xl md:text-3xl font-bold mb-3 text-[#111]">

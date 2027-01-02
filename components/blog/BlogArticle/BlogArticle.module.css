@@ -224,3 +224,68 @@
   text-align: center;
   color: #555;
 }
+
+/* Tira de tatuajes: se desliza de lado en celular y va en columnas en computador */
+.strip,
+.blogContent :global(.tattoo-strip) {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  padding-bottom: 0.75rem;
+  scrollbar-width: thin;
+  scrollbar-color: #212121 #e5e5e5;
+}
+
+.blogContent :global(.tattoo-strip) {
+  margin: 1.75rem 0;
+}
+
+.strip figure,
+.blogContent :global(.tattoo-strip figure) {
+  position: relative;
+  flex: 0 0 70%;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 0.75rem;
+  background: #212121;
+  scroll-snap-align: start;
+}
+
+.strip figure img,
+.blogContent :global(.tattoo-strip img) {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  margin: 0;
+  border-radius: 0;
+}
+
+.strip figcaption,
+.blogContent :global(.tattoo-strip figcaption) {
+  position: absolute;
+  left: 0.6rem;
+  bottom: 0.6rem;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .strip,
+  .blogContent :global(.tattoo-strip) {
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+
+  .strip figure,
+  .blogContent :global(.tattoo-strip figure) {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}

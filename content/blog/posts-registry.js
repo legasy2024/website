@@ -2692,6 +2692,44 @@ const blogPostsRegistry = [
     },
     "published": true,
     "order": 356
+  },
+  {
+    "id": "tattoo-prices-medellin-vs-cali",
+    "category": "guides",
+    "slugs": {
+      "es": "precios-de-tatuajes-medellin-vs-cali",
+      "en": "tattoo-prices-medellin-vs-cali"
+    },
+    "image": "/img/portfolio-blog/medellin/espalda-completa-hannya.jpg",
+    "date": {
+      "es": "2 de enero de 2027",
+      "en": "January 2, 2027"
+    },
+    "label": {
+      "es": "Viajes",
+      "en": "Travel"
+    },
+    "published": true,
+    "order": 357
+  },
+  {
+    "id": "medellin-to-cali-tattoo-itinerary",
+    "category": "guides",
+    "slugs": {
+      "es": "de-medellin-a-cali-itinerario-para-tatuarte",
+      "en": "medellin-to-cali-tattoo-itinerary"
+    },
+    "image": "/img/portfolio-blog/medellin/manga-completa-dioses-griegos.jpg",
+    "date": {
+      "es": "2 de enero de 2027",
+      "en": "January 2, 2027"
+    },
+    "label": {
+      "es": "Viajes",
+      "en": "Travel"
+    },
+    "published": true,
+    "order": 358
   }
 ];
 

@@ -6,6 +6,11 @@ import hannyaBackImg from "@/components/home/LandingSection/assets/hero-espalda-
 import lionSleeveImg from "@/components/portfolio/assets/realismo/realismo2.jpg";
 import greekSleeveImg from "@/components/portfolio/assets/realismo/realismo10.jpg";
 
+const medellinImages = [
+  "/img/portfolio-blog/medellin/espalda-completa-medusa-templo.jpg",
+  "/img/portfolio-blog/medellin/manga-completa-guerrero-casco.jpg",
+  "/img/portfolio-blog/medellin/leopardo-mariposas-color.jpg",
+];
 const workImages = [poseidonBackImg, hannyaBackImg, lionSleeveImg, greekSleeveImg];
 
 const SITE = "https://www.legassystudio.com";
@@ -50,6 +55,18 @@ const copy = {
       { t: "Get tattooed in Cali", p: "A private studio in south Cali, near Mall Plaza. Open Monday to Saturday, 8am to 5pm." },
       { t: "Heal and fly home", p: "We explain the aftercare for your trip and Cali's warm, humid climate before you leave." },
     ],
+    medellin: {
+      title: "Visiting from Medellín?",
+      photoAlts: [
+        "Full back tattoo with Medusa, a Greek profile and a temple, Legassy Studio, Cali",
+        "Full sleeve tattoo with a helmeted warrior and a bearded face, Legassy Studio, Cali",
+        "Realism leopard tattoo with orange butterflies, Legassy Studio, Cali",
+      ],
+      text: "Cali is a direct flight away, a little over an hour. Send us your idea while you're still in Medellín and you'll have a plan, dates and a written quote before you buy the ticket.",
+      cta: "Plan my trip from Medellín",
+      waText: "Hi! I'm in Medellín and I'd like to plan a tattoo trip to Cali. My dates and idea are: ",
+      link: { href: "/en/blog/medellin-to-cali-tattoo-itinerary", label: "See the 4-day itinerary" },
+    },
     factsTitle: "Good to know before you travel",
     facts: [
       { k: "Language", v: "English and Spanish. Pablo, our founder, speaks English." },
@@ -68,6 +85,8 @@ const copy = {
     guidesTitle: "Guides for planning your trip",
     guides: [
       { href: "/en/blog/first-time-tattoo-tourist-read-this-before-booking", label: "First-time tattoo tourist? Read this before you book" },
+      { href: "/en/blog/cali-vs-medellin-for-a-tattoo-trip", label: "Cali vs. Medellín for a tattoo" },
+      { href: "/en/blog/tattoo-prices-medellin-vs-cali", label: "Tattoo prices in Medellín vs. Cali" },
       { href: "/en/blog/how-long-should-a-tattoo-trip-be-sessions-vs-sightseeing", label: "How long should a tattoo trip be?" },
       { href: "/en/blog/real-cost-breakdown-tattoo-trip-flights-hotel-ink", label: "The real cost of a tattoo trip" },
       { href: "/en/blog/how-much-does-a-tattoo-cost-in-cali-colombia", label: "Tattoo prices in Cali" },
@@ -127,6 +146,18 @@ const copy = {
       { t: "Tatúate en Cali", p: "Un estudio privado en el sur de Cali, cerca de Mall Plaza. Abierto de lunes a sábado, de 8am a 5pm." },
       { t: "Cicatriza y vuelve a casa", p: "Antes de que te vayas te explicamos los cuidados para tu viaje y para el clima cálido y húmedo de Cali." },
     ],
+    medellin: {
+      title: "¿Estás en Medellín?",
+      photoAlts: [
+        "Tatuaje de espalda completa con Medusa, un perfil griego y un templo, Legassy Studio, Cali",
+        "Tatuaje de manga completa con un guerrero con casco y un rostro con barba, Legassy Studio, Cali",
+        "Tatuaje de leopardo en realismo con mariposas naranjas, Legassy Studio, Cali",
+      ],
+      text: "Cali está a un vuelo directo de poco más de una hora. Envíanos tu idea desde allá y tendrás el plan, las fechas y la cotización por escrito antes de comprar el tiquete.",
+      cta: "Planear desde Medellín",
+      waText: "¡Hola! Estoy en Medellín y quiero planear un viaje a Cali para tatuarme. Mis fechas y mi idea son: ",
+      link: { href: "/es/blog/de-medellin-a-cali-itinerario-para-tatuarte", label: "Ver el itinerario de 4 días" },
+    },
     factsTitle: "Lo que debes saber antes de viajar",
     facts: [
       { k: "Idioma", v: "Español e inglés. Pablo, el fundador, habla inglés." },
@@ -144,6 +175,8 @@ const copy = {
     guidesTitle: "Guías para planear tu viaje",
     guides: [
       { href: "/es/blog/guia-primer-turista-tatuaje-lee-antes-de-reservar", label: "¿Primer viaje para tatuarte? Lee esto antes de reservar" },
+      { href: "/es/blog/cali-o-medellin-para-tatuarte", label: "¿Cali o Medellín para tatuarte?" },
+      { href: "/es/blog/precios-de-tatuajes-medellin-vs-cali", label: "Precios de tatuajes: Medellín vs. Cali" },
       { href: "/es/blog/cuanto-debe-durar-un-viaje-de-tatuajes-sesiones-vs-turismo", label: "¿Cuánto debe durar un viaje de tatuajes?" },
       { href: "/es/blog/cuanto-cuesta-viaje-de-tatuajes-vuelos-hotel-tinta", label: "Cuánto cuesta un viaje de tatuajes" },
       { href: "/es/blog/cuanto-cuesta-un-tatuaje-en-cali", label: "Cuánto cuesta un tatuaje en Cali" },
@@ -195,6 +228,7 @@ export async function generateMetadata({ params: { locale } }) {
 export default function TattooTripPage({ params: { locale } }) {
   const t = pick(locale);
   const waUrl = `https://wa.me/${WA}?text=${encodeURIComponent(t.waText)}`;
+  const waMedellinUrl = `https://wa.me/${WA}?text=${encodeURIComponent(t.medellin.waText)}`;
 
   const schema = {
     "@context": "https://schema.org",
@@ -326,6 +360,42 @@ export default function TattooTripPage({ params: { locale } }) {
             </li>
           ))}
         </ol>
+      </section>
+
+      <section id="medellin" className="mx-auto w-full max-w-[1200px] scroll-mt-20 px-5 pt-12 desktop:px-0">
+        <div className="overflow-hidden rounded-2xl bg-[#D8CDBC] text-black lg:grid lg:grid-cols-[3fr_4fr]">
+          <div className="grid grid-cols-3 gap-1 lg:order-2">
+            {medellinImages.map((src, i) => (
+              <div key={src} className="relative aspect-[3/4] lg:aspect-auto lg:min-h-[340px]">
+                <Image
+                  src={src}
+                  alt={t.medellin.photoAlts[i]}
+                  fill
+                  sizes="(min-width: 1024px) 230px, 33vw"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
+          <div className="p-6 md:p-8 lg:self-center">
+            <h2 className="text-2xl font-bold md:text-3xl">{t.medellin.title}</h2>
+            <p className="mt-2 max-w-2xl">{t.medellin.text}</p>
+            <div className="mt-6 flex flex-col items-start gap-4">
+            <a
+              href={waMedellinUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta="tattoo_trip_whatsapp_medellin"
+              className="inline-flex rounded-full bg-black px-6 py-3 font-semibold text-white transition-colors hover:bg-gray-800"
+            >
+              {t.medellin.cta}
+            </a>
+            <Link href={t.medellin.link.href} className="font-semibold underline underline-offset-4">
+              {t.medellin.link.label}
+            </Link>
+            </div>
+          </div>
+        </div>
       </section>
 
       <section className="mx-auto w-full max-w-[1200px] px-5 pt-12 desktop:px-0">
