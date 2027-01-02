@@ -288,4 +288,8 @@
     flex: 1 1 0;
     min-width: 0;
   }
+
+  .blogContent :global(.tattoo-strip figure:only-child) {
+    flex: 0 1 20rem;
+  }
 }

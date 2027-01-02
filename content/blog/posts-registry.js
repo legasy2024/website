@@ -2472,7 +2472,7 @@ const blogPostsRegistry = [
       "es": "tatuajes-de-realismo-en-cali",
       "en": "realism-tattoos-in-cali-colombia"
     },
-    "image": "/img/portfolio-blog/realismo-cali/manga-leon-realismo-cali.jpg",
+    "image": "/img/portfolio-blog/medellin/espalda-completa-rostro-alas.jpg",
     "date": {
       "es": "2 de noviembre de 2026",
       "en": "November 2, 2026"
